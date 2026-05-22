@@ -17,6 +17,14 @@ You record a demo, a tutorial, or a quick walkthrough. Screenize watches your cu
 
 Unlike paid alternatives, Screenize is **free** and gives you **control** over every zoom, transition, and effect through a timeline editor.
 
+## Project Status (May 22, 2026)
+
+Development of Screenize is currently paused.
+
+I started Screenize because there was no open-source Screen Studio-style app with automatic editing features. I wanted to build something useful for myself and other indie hackers. Since then, newer open-source projects such as [Recordly](https://github.com/webadderallorg/Recordly) have appeared and raised the quality bar for screen recording and editing tools.
+
+Because the original reason for continuing Screenize is no longer as strong, I do not plan to actively develop it for now. Screenize will remain open source. If these alternatives move in a commercial-only direction, I may return to active development.
+
 ## Why Screenize?
 
 **You don't need to pay $89+ for polished screen recordings.**
@@ -77,7 +85,7 @@ On first launch, Screenize asks for four permissions:
 
 ## Contributing
 
-Screenize is built in the open. Bug reports, feature ideas, and code contributions are all welcome. Check the [Contributing Guide](CONTRIBUTING.md) to get started.
+Screenize remains open source, but active development is paused as of May 22, 2026. Issues and pull requests are still welcome, but responses may be slow. Check the [Contributing Guide](CONTRIBUTING.md) for the existing contribution process.
 
 AI-assisted contributions (Claude Code, Copilot, etc.) are welcome too, as long as they're well-tested. See [CLAUDE.md](CLAUDE.md) for AI agent guidance.
 
