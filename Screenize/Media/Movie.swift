@@ -2,6 +2,7 @@ import AVFoundation
 import CoreImage
 import Foundation
 import ImageIO
+import Metal
 import UniformTypeIdentifiers
 
 extension CMTime {
@@ -79,21 +80,27 @@ struct Movie {
         return item
     }
 
-    func frame(at time: Double, to url: URL) async throws {
-        try require(time >= 0 && time < duration && url.pathExtension.lowercased() == "png",
-                    "Expected a time inside the edit and a .png path.")
+    func still(at time: Double, maximumSize: CGSize = .zero) async throws -> CGImage {
         let generator = AVAssetImageGenerator(asset: composition)
         generator.videoComposition = filters
+        generator.maximumSize = maximumSize
         generator.requestedTimeToleranceBefore = .studio(1.0 / 30)
         generator.requestedTimeToleranceAfter = .studio(1.0 / 30)
-        let image: CGImage
         do {
-            image = try await generator.image(at: .studio(time)).image
+            return try await StillDecoder.shared.frame(generator, url: software.movie, time: time)
         } catch {
             try Task.checkCancellation()
             guard SoftwareRender.executable != nil else { throw error }
-            return try software.frame(at: time, to: url)
+            let image = try software.still(at: time)
+            await StillDecoder.shared.useSoftware(for: software.movie)
+            return image
         }
+    }
+
+    func frame(at time: Double, to url: URL) async throws {
+        try require(time >= 0 && time < duration && url.pathExtension.lowercased() == "png",
+                    "Expected a time inside the edit and a .png path.")
+        let image = try await still(at: time)
         let data = NSMutableData()
         guard let output = CGImageDestinationCreateWithData(data, UTType.png.identifier as CFString, 1, nil) else {
             throw StudioError("Cannot initialize PNG encoding.")
@@ -139,4 +146,39 @@ struct Movie {
 
 private struct ExportCancellation: @unchecked Sendable {
     let session: AVAssetExportSession
+}
+
+/// Serialize still requests across the poster, filmstrip and inspector. An actor alone
+/// allows the next request to enter while the generator is suspended. Once a working
+/// fallback is found for a movie, avoid opening a failing decoder for every thumbnail.
+actor StillDecoder {
+    static let shared = StillDecoder()
+    private let software = NSCache<NSURL, NSNumber>()
+    // Headless sessions can expose VideoToolbox capabilities without a usable render device.
+    private let softwareOnly = MTLCreateSystemDefaultDevice() == nil && SoftwareRender.executable != nil
+    private var tail: Task<Void, Never>?
+
+    private init() { software.countLimit = 64 }
+
+    func useSoftware(for url: URL) {
+        software.setObject(true, forKey: url as NSURL)
+    }
+
+    func frame(_ generator: AVAssetImageGenerator, url: URL, time: Double) async throws -> CGImage {
+        try Task.checkCancellation()
+        if softwareOnly { throw StudioError("No Metal device available for preview.") }
+        let previous = tail
+        let task = Task {
+            await previous?.value
+            try Task.checkCancellation()
+            if software.object(forKey: url as NSURL) != nil { throw StudioError("Using software decoding.") }
+            return try await generator.image(at: .studio(time)).image
+        }
+        tail = Task { _ = await task.result }
+        return try await withTaskCancellationHandler {
+            try await task.value
+        } onCancel: {
+            task.cancel()
+        }
+    }
 }

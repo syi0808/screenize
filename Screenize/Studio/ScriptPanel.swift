@@ -5,46 +5,74 @@ struct ScriptPanel: View {
     @State private var draft: StepDraft?
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        VStack(spacing: 0) {
             HStack {
-                Text("Scenario").font(.headline)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text("Scenario").font(.headline)
+                    Text("\(model.steps.count) steps  ·  \(Scenario.duration(model.steps).timecode)")
+                        .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                }
                 Spacer()
-                Text(Scenario.duration(model.steps).timecode).monospacedDigit().foregroundStyle(.secondary)
                 Menu {
                     ForEach(Step.Kind.allCases, id: \.self) { kind in
-                        Button(kind.title) {
+                        Button {
                             let start = model.steps.isEmpty ? 0.5 : Scenario.duration(model.steps) + 0.3
-                            draft = StepDraft(step: .draft(kind, at: start))
-                        }
+                            present(.draft(kind, at: start))
+                        } label: { Label(kind.title, systemImage: kind.icon) }
                     }
-                } label: { Image(systemName: "plus") }
-                .menuStyle(.borderlessButton).frame(width: 38)
-            }
-            Text("Edit the next replay here. Recorded takes keep their original actions.").font(.caption).foregroundStyle(.secondary)
-            if let take = model.take, !take.events.isEmpty {
-                Button("Use actions from this take") { model.apply(Change(scenario: take.events)) }
-            }
-            if model.steps.isEmpty {
-                Button("Rehearse in a window…") { model.configure(.rehearsal) }
-            } else {
-                Button("Replay & Record…") { model.configure(.replay) }.buttonStyle(.borderedProminent)
-                if let problem = validation {
-                    Label(problem, systemImage: "exclamationmark.circle").font(.caption).foregroundStyle(Ink.coral)
-                }
-            }
-            LazyVStack(spacing: 7) {
+                } label: { Label("Add Step", systemImage: "plus") }
+                .fixedSize()
+            }.padding(16)
+            Divider()
+            List {
                 ForEach(Array(model.steps.enumerated()), id: \.offset) { index, step in
                     row(index, step)
                 }
             }
+            .listStyle(.inset)
+            .overlay {
+                if model.steps.isEmpty {
+                    EmptyState(title: "No Steps", icon: "list.bullet.rectangle",
+                               message: "Rehearse in a window or add the first step above.")
+                }
+            }
+            Divider()
+            VStack(alignment: .leading, spacing: 12) {
+                if let take = model.take, !take.events.isEmpty {
+                    Button("Use Actions from This Take") { model.apply(Change(scenario: take.events)) }
+                        .buttonStyle(.link).disabled(model.steps == take.events)
+                }
+                if let problem = validation, !model.steps.isEmpty {
+                    Label(problem, systemImage: "exclamationmark.triangle.fill").font(.callout)
+                        .foregroundStyle(.primary, .orange).fixedSize(horizontal: false, vertical: true)
+                } else {
+                    Text("Script edits affect the next replay. Existing takes keep their recorded actions.")
+                        .font(.caption).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
+                }
+                HStack {
+                    Button("Rehearse…") { model.configure(.rehearsal) }
+                    Spacer()
+                    Button("Replay & Record…") { model.configure(.replay) }
+                        .buttonStyle(.borderedProminent).disabled(validation != nil)
+                }
+            }.padding(14)
         }
         .sheet(item: $draft) { selection in
-            StepEditor(step: selection.step) { changed in
+            StepEditor(model: model, step: selection.step) { changed in
                 var steps = model.steps
-                if let index = selection.index, steps.indices.contains(index) { steps[index] = changed } else { steps.append(changed) }
-                model.apply(Change(scenario: steps.sorted { $0.at < $1.at }))
+                if let index = selection.index {
+                    guard steps.indices.contains(index), steps[index] == selection.step else { return false }
+                    steps[index] = changed
+                } else { steps.append(changed) }
+                return model.apply(Change(scenario: steps.sorted { $0.at < $1.at }))
             }
         }
+    }
+
+    private func present(_ step: Step, at index: Int? = nil) {
+        model.halt()
+        model.seek(step.at)
+        draft = StepDraft(step: step, index: index)
     }
 
     private var validation: String? {
@@ -55,42 +83,43 @@ struct ScriptPanel: View {
     }
 
     private func row(_ index: Int, _ step: Step) -> some View {
-        HStack(spacing: 6) {
-            Button {
-                model.seek(step.at)
-                draft = StepDraft(step: step, index: index)
-            } label: {
-                HStack(spacing: 9) {
-                    Text(String(format: "%02d", index + 1)).font(.caption.monospacedDigit())
-                        .foregroundStyle(step.needsText ? Ink.coral : Ink.mint)
+        HStack(spacing: 8) {
+            Button { present(step, at: index) } label: {
+                HStack(spacing: 10) {
+                    Image(systemName: step.needsText ? "exclamationmark.triangle" : step.kind.icon)
+                        .foregroundStyle(step.needsText ? Color.orange : .accentColor).frame(width: 21)
                     VStack(alignment: .leading, spacing: 4) {
                         Text(step.needsText ? "Enter replacement text" : step.label ?? step.kind.title).lineLimit(1)
-                        Text("\(step.at.timecode) · " + String(format: "%.2fs", step.length))
+                        Text("\(step.at.timecode) · " + String(format: "%.2f s", step.length))
                             .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                     }
                     Spacer()
-                }.contentShape(Rectangle())
+                }.padding(.vertical, 6).contentShape(Rectangle())
             }.buttonStyle(.plain)
-            Menu {
-                Button("Jump to time") { model.seek(step.at) }
-                Button("Move up") { move(index, -1) }.disabled(index == 0)
-                Button("Move down") { move(index, 1) }.disabled(index + 1 == model.steps.count)
-                Button("Duplicate") {
-                    var duplicate = step
-                    duplicate.at = step.end + 0.1
-                    draft = StepDraft(step: duplicate)
-                }
-                Divider()
-                Button("Remove", role: .destructive) {
-                    var steps = model.steps
-                    steps.remove(at: index)
-                    model.apply(Change(scenario: steps))
-                }
-            } label: { Image(systemName: "ellipsis") }
-            .menuStyle(.borderlessButton).frame(width: 30)
+            Menu { actions(index, step) } label: {
+                Label("Step Options", systemImage: "ellipsis.circle")
+            }.labelStyle(.iconOnly).menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize()
+        }.contextMenu { actions(index, step) }
+    }
+
+    @ViewBuilder private func actions(_ index: Int, _ step: Step) -> some View {
+        Button("Edit Step…") { present(step, at: index) }
+        Button("Jump to Time") { model.seek(step.at) }
+        Divider()
+        Button("Move Up") { move(index, -1) }.disabled(index == 0)
+        Button("Move Down") { move(index, 1) }.disabled(index + 1 == model.steps.count)
+        Button("Duplicate…") {
+            var duplicate = step
+            duplicate.at = step.end + 0.1
+            present(duplicate)
         }
-        .padding(10)
-        .background(Ink.surface, in: RoundedRectangle(cornerRadius: 7))
+        Divider()
+        Button("Delete", role: .destructive) {
+            var steps = model.steps
+            guard steps.indices.contains(index), steps[index] == step else { return }
+            steps.remove(at: index)
+            model.apply(Change(scenario: steps))
+        }
     }
 
     private func move(_ index: Int, _ delta: Int) {
@@ -107,54 +136,76 @@ private struct StepDraft: Identifiable {
 extension Step.Kind {
     var title: String {
         switch self {
-        case .rightClick: return "Right click"
-        case .doubleClick: return "Double click"
-        case .text: return "Type text"
-        case .key: return "Press key"
-        case .focus: return "Camera focus"
+        case .rightClick: return "Right Click"
+        case .doubleClick: return "Double Click"
+        case .text: return "Type Text"
+        case .key: return "Press Key"
+        case .focus: return "Camera Focus"
         default: return rawValue.capitalized
+        }
+    }
+
+    var icon: String {
+        switch self {
+        case .click: return "cursorarrow.click"
+        case .doubleClick: return "cursorarrow.click.2"
+        case .rightClick: return "computermouse"
+        case .text: return "text.cursor"
+        case .key: return "keyboard"
+        case .focus: return "viewfinder"
+        case .wait: return "clock"
+        case .drag: return "arrow.up.and.down.and.arrow.left.and.right"
+        case .move: return "cursorarrow"
+        case .scroll: return "arrow.up.arrow.down"
         }
     }
 }
 
-private struct StepEditor: View {
+struct StepEditor: View {
+    @ObservedObject var model: StudioModel
     @State var step: Step
-    var apply: (Step) -> Void
+    var apply: (Step) -> Bool
+    @State private var destination = false
     @Environment(\.dismiss) private var dismiss
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 15) {
-            Text("Scenario step").font(.title2.weight(.semibold))
-            Picker("Action", selection: Binding(get: { step.kind }, set: { kind in
-                step = Step.draft(kind, at: step.at)
-            })) {
-                ForEach(Step.Kind.allCases, id: \.self) { kind in Text(kind.title).tag(kind) }
-            }
-            TextField("Label (optional)", text: Binding(get: { step.label ?? "" }, set: { step.label = $0.isEmpty ? nil : $0 }))
+        VStack(alignment: .leading, spacing: 16) {
+            Text("Scenario Step").font(.title2.weight(.semibold))
             HStack {
-                Text("Start (s)")
-                number($step.at)
-                Spacer()
-                Text("Length (s)")
-                number(Binding(get: { step.length }, set: { step.duration = $0 }))
+                Picker("Action", selection: Binding(get: { step.kind }, set: { kind in
+                    step = Step.draft(kind, at: step.at)
+                    destination = false
+                })) {
+                    ForEach(Step.Kind.allCases, id: \.self) { kind in
+                        Label(kind.title, systemImage: kind.icon).tag(kind)
+                    }
+                }.fixedSize()
+                TextField("Label (optional)", text: Binding(get: { step.label ?? "" }, set: { step.label = $0.isEmpty ? nil : $0 }))
+            }
+            HStack(spacing: 32) {
+                number("Start (s)", $step.at)
+                number("Length (s)", Binding(get: { step.length }, set: { step.duration = $0 }))
             }
             if step.kind.usesPoint {
-                Text("Target").font(.headline)
-                PointControl(point: Binding(get: { step.point ?? .middle }, set: { step.point = $0; step.area = nil }))
-            }
-            if step.kind == .drag {
-                Text("Destination").font(.headline)
-                PointControl(point: Binding(get: { step.to ?? .middle }, set: { step.to = $0 }))
+                if step.kind == .drag {
+                    Picker("Drag Position", selection: $destination) {
+                        Text("Start").tag(false)
+                        Text("Destination").tag(true)
+                    }.pickerStyle(.segmented)
+                } else {
+                    Text("Target").font(.headline)
+                }
+                PointControl(model: model, point: point, time: step.at, sourceTime: true)
             }
             if step.kind == .scroll {
-                HStack {
-                    Text("Scroll pixels (+ up, − down)")
+                LabeledContent("Scroll pixels (+ up, − down)") {
                     TextField("Delta", value: Binding(get: { step.delta ?? 0 }, set: { step.delta = $0 }), format: .number)
+                        .multilineTextAlignment(.trailing).frame(width: 96)
                 }
             }
             if step.kind == .text {
                 TextField("Demo text", text: Binding(get: { step.text ?? "" }, set: { step.text = $0 }))
-                Text("This text is saved and typed on replay. Use sample values.").font(.caption).foregroundStyle(.secondary)
+                Text("This text is saved and typed on replay. Use sample values.").font(.callout).foregroundStyle(.secondary)
             }
             if step.kind == .key {
                 Picker("Key", selection: Binding(get: { step.key ?? "return" }, set: { step.key = $0 })) {
@@ -164,9 +215,16 @@ private struct StepEditor: View {
             HStack {
                 Spacer()
                 Button("Cancel") { dismiss() }.keyboardShortcut(.cancelAction)
-                Button("Save Step") { apply(step); dismiss() }.buttonStyle(.borderedProminent)
+                Button("Save Step") { if apply(step) { dismiss() } }.keyboardShortcut(.defaultAction)
                     .disabled((try? Scenario.validate([step])) == nil)
             }
-        }.frame(width: 380).padding(24)
+        }.frame(width: 448).padding(22)
+    }
+
+    private var point: Binding<NormalizedPoint> {
+        if destination {
+            return Binding(get: { step.to ?? .middle }, set: { step.to = $0 })
+        }
+        return Binding(get: { step.point ?? .middle }, set: { step.point = $0; step.area = nil })
     }
 }

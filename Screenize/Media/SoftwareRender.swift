@@ -1,7 +1,5 @@
 import CoreGraphics
 import Foundation
-import ImageIO
-import UniformTypeIdentifiers
 
 /// Headless Macs can lack a working VideoToolbox session. When installed, FFmpeg
 /// handles codecs only. Camera evaluation still comes from the same take and plan.
@@ -119,25 +117,18 @@ struct SoftwareRender {
         guard encoder.terminationStatus == 0 else { throw error }
     }
 
-    func frame(at time: Double, to url: URL) throws {
+    func still(at time: Double) throws -> CGImage {
+        guard let frame = ClipPosition.resolve(time, in: take.edit.clips) else { throw error }
         let painter = try BitmapPainter(width: width, height: height, take: take)
-        var cursor = 0.0
-        for clip in take.edit.clips {
-            defer { cursor += clip.duration }
-            guard time < cursor + clip.duration else { continue }
-            let source = clip.start + (time - cursor) * clip.rate
-            try decode(start: min(source, clip.end - min(1 / Double(fps), clip.end - clip.start)), count: 1, rate: 1) { data in
-                _ = try painter.draw(data, at: time)
-                let output = NSMutableData()
-                guard let image = painter.context.makeImage(),
-                      let target = CGImageDestinationCreateWithData(output, UTType.png.identifier as CFString, 1, nil) else { throw error }
-                CGImageDestinationAddImage(target, image, nil)
-                guard CGImageDestinationFinalize(target) else { throw error }
-                try (output as Data).write(to: url, options: .withoutOverwriting)
-            }
-            return
+        let clip = take.edit.clips[frame.index]
+        let last = clip.end - min(1 / Double(fps), clip.end - clip.start)
+        var output: CGImage?
+        try decode(start: min(frame.sourceTime, last), count: 1, rate: 1) { data in
+            _ = try painter.draw(data, at: time)
+            output = painter.context.makeImage()
         }
-        throw error
+        guard let output else { throw error }
+        return output
     }
 }
 
