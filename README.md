@@ -1,98 +1,69 @@
 <p align="center">
-  <img src="Screenize/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" alt="Screenize" width="128" height="128">
+  <img src="Screenize/Assets.xcassets/AppIcon.appiconset/icon_128x128.png" alt="Screenize" width="88">
 </p>
 
-<h1 align="center">Screenize</h1>
+# Screenize
 
-<p align="center">
-  <strong>Free, open-source Screen Studio alternative for macOS</strong><br>
-  Record your screen. Let auto-zoom do the rest.
-</p>
+A native macOS recording studio for repeatable product demos. Record a window once, edit the actions, then record another take from the script. The editor, command line and MCP server work on the same local project.
 
-<p align="center">
-  <img src="docs/demo.gif" alt="Screenize demo" style="max-width: 100%; width: 520px;" />
-</p>
+This branch contains a clean rewrite for macOS 13 or later. The original app and its releases remain available on [main](https://github.com/syi0808/screenize/tree/main). Do not install the old Homebrew release to try this branch.
 
-You record a demo, a tutorial, or a quick walkthrough. Screenize watches your cursor and clicks, then zooms, pans, and adds effects on its own. No manual keyframing needed.
+## Build and launch
 
-Unlike paid alternatives, Screenize is **free** and gives you **control** over every zoom, transition, and effect through a timeline editor.
-
-## Project Status (May 22, 2026)
-
-Development of Screenize is currently paused.
-
-I started Screenize because there was no open-source Screen Studio-style app with automatic editing features. I wanted to build something useful for myself and other indie hackers. Since then, newer open-source projects such as [Recordly](https://github.com/webadderallorg/Recordly) have appeared and raised the quality bar for screen recording and editing tools.
-
-Because the original reason for continuing Screenize is no longer as strong, I do not plan to actively develop it for now. Screenize will remain open source. If these alternatives move in a commercial-only direction, I may return to active development.
-
-## Why Screenize?
-
-**You don't need to pay $89+ for polished screen recordings.**
-
-- **Auto-zoom that gets it right.** Two smart camera modes: one follows your cursor in real time with spring physics, the other plans zoom levels per activity (typing, clicking, scrolling, dragging). Both are customizable down to the smallest detail.
-- **Timeline editor, not a black box.** Don't like how a zoom turned out? Edit it. Every auto-generated keyframe is visible and adjustable on a multi-track timeline.
-- **Click effects & keystroke overlays.** Ripple animations on clicks, keyboard shortcut badges (⌘C, ⇧⌘Z) on screen. Your viewers see what you're doing.
-- **Make it look good.** Gradient backgrounds, rounded corners, shadows, custom cursors, motion blur on fast transitions. The result looks like you spent hours on it.
-- **Export your way.** MP4, MOV (ProRes), or GIF. Up to 4K, up to 240fps. sRGB, Display P3, BT.709, BT.2020. Save presets for your workflow.
-- **Capture everything.** System audio + mic, screen or single window, 720p to 4K, variable frame rate for smaller files.
-- **6 languages.** English, Korean, Chinese, Japanese, French, and German.
-
-## Install
-
-**Homebrew (recommended)**
+Open `Screenize.xcodeproj` and run the Screenize scheme, or build from a checkout with Xcode installed.
 
 ```bash
-brew install --cask thedavidweng/tap/screenize
+git clone --branch rewrite/studio https://github.com/syi0808/screenize.git
+cd screenize
+xcodebuild -project Screenize.xcodeproj -scheme Screenize -configuration Release \
+  -derivedDataPath "$PWD/DerivedData" build
+open DerivedData/Build/Products/Release/Screenize.app
 ```
 
-**Manual download**
+No package downloads are required to build. The checked-in project is generated from `project.yml`. Run `xcodegen generate` after adding or moving source files. AVFoundation and Core Image handle playback and rendering. On hosts where the system decoder or encoder fails, export and PNG inspection can use a locally installed FFmpeg at `/opt/homebrew/bin/ffmpeg` or `/usr/local/bin/ffmpeg`.
 
-Grab the latest `.dmg` from [GitHub Releases](https://github.com/syi0808/screenize/releases) and drag Screenize into Applications.
+## Make a walkthrough
 
-> **First launch on macOS:** Since Screenize isn't notarized with Apple yet, macOS will show a warning. Right-click the app, select **Open**, and confirm. You only need to do this once.
+1. Choose **Record** to capture a display or window, or **Rehearse** to capture one window and a script. Choose the location for a new `.screenize` package. Screen recording permission is required. Select 30 or 60 fps and optionally system audio or a microphone. Microphone capture requires macOS 15 or later.
+2. Perform the walkthrough. Pause or stop from the window or menu bar. A rehearsal is a playable take immediately. Saving a rehearsal replaces the editable script. Earlier takes keep their original interactions.
+3. Open **Script** to inspect the sequence, change timings, add, duplicate, reorder or remove actions. Typing markers require input monitoring or Accessibility access. Screenize does not capture typed characters. Supply demo text in the empty steps. Text you explicitly supply is stored in the project. Original video and audio can still contain sensitive content.
+4. Reset the target app to its initial state. Review the script and choose **Replay & Record**. This sends real input to the selected window. Accessibility access is required. Escape interrupts replay. Changing the foreground target or covering an action point stops the run. A successful replay creates another take. Select an older take at any time.
+5. In **Edit**, split at the playhead with ⌘B, reorder or remove clips, change source ranges and playback speed, adjust the canvas and mute audio. In **Camera**, change the maximum zoom or hold time and set manual regions. Use 1× for a wide shot. Edits save immediately. Undo and redo are available in the editor.
+6. Export a new MP4 or MOV with ⌘E. Existing output files are protected. Use **Import** to add MOV, MP4 or M4V footage. Imported video needs interaction data or manual regions for camera movement.
 
-### Permissions
+## How framing works
 
-On first launch, Screenize asks for four permissions:
+The camera plans the full edit before playback. It groups nearby actions, frames the bounds of controls when Accessibility provides them, keeps large drags in view and holds still when the next action is already visible. Rapid jumps can widen a shot. Scrolling sustains an existing shot. Ordinary pointer movement alone does not start a zoom.
 
-| Permission | Why |
-| --- | --- |
-| Screen Recording | Capture your screen |
-| Microphone | Record audio |
-| Input Monitoring | Track clicks and keystrokes |
-| Accessibility | Detect UI elements for smart zoom |
+Crop boundaries interpolate with a quintic easing curve. The result at a timestamp is independent of frame rate and playback history. Replays draw a separate pointer from the action timings, hiding it during text entry. Direct recordings and rehearsals keep the native pointer.
 
-## How It Works
+The interaction-based approach was informed by [Recordly](https://github.com/webadderallorg/Recordly) and the [scenario recording experiment](https://github.com/syi0808/screenize/tree/senario-based-capture). The Swift implementation is independent.
 
-1. **Pick a screen or window** and hit record
-2. **Do your thing.** Screenize tracks your cursor, clicks, and keystrokes in the background
-3. **Open the editor.** Auto-generated zoom and effects are already on the timeline
-4. **Tweak if needed.** Adjust any keyframe, add click effects, change cursor styles
-5. **Export.** One click, done
+## Automate
 
-### Keyboard Shortcuts
+The app executable supports one-shot JSON commands, a persistent JSON Lines session and MCP over stdio. See the [agent guide](docs/automation.md) for the tool contract, examples, concurrency model and expected permissions.
 
-| Shortcut | Action |
-| --- | --- |
-| `Cmd+Shift+2` | Toggle recording (global hotkey) |
-| `Cmd+N` | New recording |
-| `Cmd+R` | Start/stop recording |
-| `Cmd+P` | Pause/resume |
-| `Cmd+E` | Export |
-| `Cmd+O` | Open video |
-| `Cmd+Shift+O` | Open project |
-| `Cmd+Z` / `Cmd+Shift+Z` | Undo / Redo |
+```bash
+BIN="$PWD/DerivedData/Build/Products/Release/Screenize.app/Contents/MacOS/Screenize"
+"$BIN" --tools
+"$BIN" --call project_create '{"project":"/tmp/Walkthrough.screenize"}'
+"$BIN" --call project_read '{"project":"/tmp/Walkthrough.screenize"}'
+```
 
-## Contributing
+## Compatibility and scope
 
-Screenize remains open source, but active development is paused as of May 22, 2026. Issues and pull requests are still welcome, but responses may be slow. Check the [Contributing Guide](CONTRIBUTING.md) for the existing contribution process.
+- A v6 project stores a versioned manifest, editable script and independent takes with relative paths under `recording/`. Opening v4 or v5 offers to import a copy. This carries over the original video, trim range, embedded audio and available click stream. Legacy camera effects, separate audio sidecars and experimental scenario files stay in the old package.
+- Replay uses window-relative coordinates. It does not relocate controls by title or navigate between apps. It supports clicks, double clicks, right clicks, movement, dragging, vertical scrolling, text, selected navigation keys, waits and focus markers. Resetting the application state is the author's responsibility.
+- The editor targets the core capture, replay and export workflow. Some features of the original app, including GIF and ProRes presets, keystroke badges, translations and Sparkle updates, remain on the original branch. The website and old design notes describe that version.
 
-AI-assisted contributions (Claude Code, Copilot, etc.) are welcome too, as long as they're well-tested. See [CLAUDE.md](CLAUDE.md) for AI agent guidance.
+## Verify
 
-## License
+```bash
+./scripts/lint.sh
+xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform=macOS' test
+python3 scripts/smoke.py "$BIN"
+```
 
-Apache License 2.0. See [LICENSE](LICENSE).
+The smoke test requires FFmpeg and ffprobe. It uses synthetic audio and video and never requests live capture or sends input. See [the design and verification notes](docs/studio.md) for the native recording checklist.
 
-## Author
-
-**Yein Sung** · [GitHub](https://github.com/syi0808)
+[Apache License 2.0](LICENSE) · [Yein Sung](https://github.com/syi0808)

@@ -7,7 +7,7 @@ Guidance for autonomous coding agents working in this repository.
 - UI framework: **SwiftUI**
 - Target platform: **macOS 13+**
 - Build system: **Xcode project** (`Screenize.xcodeproj`)
-- External dependency: **Sparkle** (via Swift Package Manager)
+- Build dependencies: Apple frameworks. Regenerate the project with XcodeGen after changing its source layout.
 
 ## Mandatory Agent Workflow
 Follow this sequence for each meaningful work unit:
@@ -20,7 +20,7 @@ Notes:
 - All generated logs/summaries/tags for vector DB workflows must be in English.
 
 ## Build, Lint, and Test Commands
-Run all commands from repository root (`/Users/sung-yein/Workspace/screenize`).
+Run all commands from the repository root.
 
 ### Build
 ```bash
@@ -36,13 +36,9 @@ Auto-fix lint violations where possible:
 ./scripts/lint.sh --fix
 ```
 
-### Tests (Current Status + How To Run)
-Current repository status:
-- There is currently **no test target** configured in `Screenize.xcodeproj`.
-- There are currently **no `*Tests*` files/directories** in the repo.
-- Primary verification today is **successful build + lint**.
+### Tests
 
-When tests are added, use these command patterns:
+The standalone ScreenizeTests target covers the domain, media, capture and automation modules. See `docs/studio.md` for direct XCTest and synthetic media verification.
 
 Run all tests for a scheme:
 ```bash
@@ -51,12 +47,12 @@ xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform
 
 Run a single test class:
 ```bash
-xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform=macOS' -only-testing:ScreenizeTests/MyFeatureTests test
+xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform=macOS' -only-testing:ScreenizeTests/CameraTests test
 ```
 
 Run a single test method:
 ```bash
-xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform=macOS' -only-testing:ScreenizeTests/MyFeatureTests/testExample test
+xcodebuild -project Screenize.xcodeproj -scheme Screenize -destination 'platform=macOS' -only-testing:ScreenizeTests/CameraTests/testFirstClickAtZeroEasesIn test
 ```
 
 Tip: if scheme/target names differ, inspect with:
@@ -103,7 +99,7 @@ General formatting expectations:
 - Use `@MainActor` for major app/state classes and UI-facing state.
 - Use `Sendable` and safe queue/concurrency boundaries where relevant.
 - Use async/await patterns consistently with existing code.
-- Keep singleton usage aligned with existing architecture (`AppState.shared`, `ProjectManager.shared`).
+- Keep capture state scoped to its StudioModel or CommandService. Use ProjectStore for revision-checked writes.
 
 ### Naming Conventions
 - Use descriptive Swift names in standard Apple style.

@@ -28,7 +28,7 @@ Be respectful and constructive. We want this to be a welcoming space for everyon
 ### Want to Submit Code?
 
 1. Fork the repo
-2. Create a branch from `main` (`git checkout -b feature/your-feature`)
+2. Create your feature branch from `rewrite/studio` for the new editor
 3. Make your changes
 4. Run the linter and make sure it builds
 5. Push to your fork and open a pull request
@@ -39,6 +39,7 @@ Be respectful and constructive. We want this to be a welcoming space for everyon
 ```bash
 git clone https://github.com/YOUR_USERNAME/screenize.git
 cd screenize
+git switch rewrite/studio
 open Screenize.xcodeproj
 ```
 
@@ -77,4 +78,4 @@ Key conventions:
 
 ## Testing
 
-There's no automated test suite yet. If you're adding new functionality, consider including tests — contributions that improve test coverage are especially welcome.
+Run the Screenize scheme tests and the synthetic media smoke test. See [the verification guide](docs/studio.md) for commands and manual recording checks.
