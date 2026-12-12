@@ -1,0 +1,46 @@
+name: Screenize
+options:
+  deploymentTarget:
+    macOS: "13.0"
+  createIntermediateGroups: true
+settings:
+  SWIFT_VERSION: "5.0"
+  CODE_SIGN_IDENTITY: "-"
+  ENABLE_USER_SCRIPT_SANDBOXING: YES
+  GENERATE_INFOPLIST_FILE: YES
+  ENABLE_HARDENED_RUNTIME: YES
+  ENABLE_DEBUG_DYLIB: NO
+  SWIFT_EMIT_LOC_STRINGS: NO
+targets:
+  Screenize:
+    type: application
+    platform: macOS
+    sources:
+      - path: Screenize
+        excludes: [Info.plist, Screenize.entitlements]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.screenize.Screenize
+      INFOPLIST_FILE: Screenize/Info.plist
+      GENERATE_INFOPLIST_FILE: NO
+      CODE_SIGN_ENTITLEMENTS: Screenize/Screenize.entitlements
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  ScreenizeTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - ScreenizeTests
+      - Screenize/Domain
+      - Screenize/Media
+      - Screenize/Capture
+      - Screenize/Automation
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.screenize.ScreenizeTests
+schemes:
+  Screenize:
+    build:
+      targets:
+        Screenize: all
+    test:
+      targets:
+        - ScreenizeTests

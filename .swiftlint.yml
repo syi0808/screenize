@@ -1,9 +1,10 @@
 # SwiftLint Configuration for Screenize
-# macOS screen recording app with Korean comments
+# Native macOS app and tests
 
 # Paths to lint
 included:
   - Screenize
+  - ScreenizeTests
 
 # Paths to exclude
 excluded:

@@ -3,1087 +3,289 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A9000001296A0001 /* SegmentPlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9100001296A0001 /* SegmentPlannerTests.swift */; };
-		EC000001296A0001 /* SpringSimulationCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC100001296A0001 /* SpringSimulationCache.swift */; };
-		EC000002296A0001 /* SpringSimulationCacheTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC100002296A0001 /* SpringSimulationCacheTests.swift */; };
-		A8000001296A0001 /* SegmentSpringSimulatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8100001296A0001 /* SegmentSpringSimulatorTests.swift */; };
-		A7000001296A0001 /* SegmentCameraGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7100001296A0001 /* SegmentCameraGeneratorTests.swift */; };
-		B4000001296A0001 /* SegmentPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4000002296A0001 /* SegmentPlanner.swift */; };
-		A0000001296A0001 /* SegmentSpringSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0000002296A0001 /* SegmentSpringSimulator.swift */; };
-		B4000005296A0001 /* SegmentCameraGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4000004296A0001 /* SegmentCameraGenerator.swift */; };
-		DB000001296A0001 /* GenerationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB000002296A0001 /* GenerationSettings.swift */; };
-		2A626F2C2F2A24C100510712 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 2A626F2B2F2A24C100510712 /* Sparkle */; };
-		2A626F302F2A280000510712 /* SparkleController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A626F2E2F2A280000510712 /* SparkleController.swift */; };
-		2A626F312F2A280000510712 /* CheckForUpdatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A626F2F2F2A280000510712 /* CheckForUpdatesView.swift */; };
-		98E0A84D3D3B09D78BC641AD /* VideoFrameAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7A2A0AC4BE1F8D342436D05 /* VideoFrameAnalyzer.swift */; };
-		A10000A0296A0001 /* PermissionWizardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11000A0296A0001 /* PermissionWizardViewModel.swift */; };
-		A10000A1296A0001 /* PermissionSetupWizardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11000A1296A0001 /* PermissionSetupWizardView.swift */; };
-		A10000A3296A0001 /* PermissionStatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11000A3296A0001 /* PermissionStatusBadge.swift */; };
-		A1F00001296A0001 /* L10nTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F10001296A0001 /* L10nTests.swift */; };
-		A1F00002296A0001 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F10002296A0001 /* L10n.swift */; };
-		A1F00004296A0001 /* L10n+Display.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F10004296A0001 /* L10n+Display.swift */; };
-		F00000A6296A0001 /* AppLanguageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A6296A0001 /* AppLanguageManager.swift */; };
-		F00000A8296A0001 /* GeneralSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A8296A0001 /* GeneralSettingsView.swift */; };
-		FA000001296A0001 /* GeneralSettingsViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA100001296A0001 /* GeneralSettingsViewTests.swift */; };
-		A1F00003296A0001 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1F10003296A0001 /* Localizable.strings */; };
-		A2000001296A0001 /* EditorViewModel+Clipboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002296A0001 /* EditorViewModel+Clipboard.swift */; };
-		A3000001296A0001 /* DeadZoneTargetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3100001296A0001 /* DeadZoneTargetTests.swift */; };
-		A4000001296A0001 /* DeadZoneTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4100001296A0001 /* DeadZoneTarget.swift */; };
-		A5000001296A0001 /* AdaptiveResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5100001296A0001 /* AdaptiveResponse.swift */; };
-		A6000001296A0001 /* AdaptiveResponseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6100001296A0001 /* AdaptiveResponseTests.swift */; };
-		AA000001296A0001 /* UnifiedEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000001296A0001 /* UnifiedEvent.swift */; };
-		AA000002296A0001 /* UserIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000002296A0001 /* UserIntent.swift */; };
-		AA000003296A0001 /* Scene.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000003296A0001 /* Scene.swift */; };
-		AA000004296A0001 /* ShotPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000004296A0001 /* ShotPlan.swift */; };
-		AA000006296A0001 /* TimedTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000006296A0001 /* TimedTransform.swift */; };
-		AD000010296A0001 /* EventTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD100010296A0001 /* EventTimeline.swift */; };
-		AD000011296A0001 /* IntentClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD100011296A0001 /* IntentClassifier.swift */; };
-		AD000021296A0001 /* MockMouseDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD100021296A0001 /* MockMouseDataSource.swift */; };
-		AD000022296A0001 /* EventTimelineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD100022296A0001 /* EventTimelineTests.swift */; };
-		AD000023296A0001 /* IntentClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD100023296A0001 /* IntentClassifierTests.swift */; };
-		AE000002296A0001 /* ShotPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE100002296A0001 /* ShotPlanner.swift */; };
-		AF000002296A0001 /* ShotPlannerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF100002296A0001 /* ShotPlannerTests.swift */; };
-		B1000010296A0001 /* TimelineView+MultiMove.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1100010296A0001 /* TimelineView+MultiMove.swift */; };
-		B2000002296A0001 /* CursorTrackEmitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100002296A0001 /* CursorTrackEmitter.swift */; };
-		B2000003296A0001 /* KeystrokeTrackEmitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2100003296A0001 /* KeystrokeTrackEmitter.swift */; };
-		B3000002296A0001 /* CursorTrackEmitterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3100002296A0001 /* CursorTrackEmitterTests.swift */; };
-		B3000003296A0001 /* KeystrokeTrackEmitterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3100003296A0001 /* KeystrokeTrackEmitterTests.swift */; };
-		B5000001296A0001 /* EasingCurveTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5100001296A0001 /* EasingCurveTests.swift */; };
-		C0000001296A0001 /* InspectorView+CameraSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0100001296A0001 /* InspectorView+CameraSection.swift */; };
-		C1000001296A0001 /* InspectorView+SegmentBindings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1100001296A0001 /* InspectorView+SegmentBindings.swift */; };
-		C2000001296A0001 /* CursorImageProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2100001296A0001 /* CursorImageProvider.swift */; };
-		C3000001296A0001 /* EditorViewModel+SmartGeneration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3000002296A0001 /* EditorViewModel+SmartGeneration.swift */; };
-		C4000001296A0001 /* EditorViewModel+SegmentOperations.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4000002296A0001 /* EditorViewModel+SegmentOperations.swift */; };
-		C5000001296A0001 /* TimelineView+Gestures.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5000002296A0001 /* TimelineView+Gestures.swift */; };
-		C6000001296A0001 /* MainWelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6100001296A0001 /* MainWelcomeView.swift */; };
-		C7000001296A0001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7100001296A0001 /* ContentView.swift */; };
-		C8000001296A0001 /* EventStreamAdapterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8100001296A0001 /* EventStreamAdapterTests.swift */; };
-		C9000001296A0001 /* DisplayLinkDriver.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9100001296A0001 /* DisplayLinkDriver.swift */; };
-		C9000002296A0001 /* SequentialFrameReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9100002296A0001 /* SequentialFrameReader.swift */; };
-		C9000003296A0001 /* ScrubController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9100003296A0001 /* ScrubController.swift */; };
-		C9000004296A0001 /* RenderCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9100004296A0001 /* RenderCoordinator.swift */; };
-		CA000001296A0001 /* PreviewTextureCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA100001296A0001 /* PreviewTextureCache.swift */; };
-		CA000002296A0001 /* MetalPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA100002296A0001 /* MetalPreviewView.swift */; };
-		CB000001296A0001 /* ExportView+Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB100001296A0001 /* ExportView+Settings.swift */; };
-		CC000001296A0001 /* GeneratorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC100001296A0001 /* GeneratorPanelView.swift */; };
-		D1000001296A0001 /* CaptureMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1100001296A0001 /* CaptureMode.swift */; };
-		D1000002296A0001 /* CaptureToolbarPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1100002296A0001 /* CaptureToolbarPanel.swift */; };
-		D1000003296A0001 /* CaptureOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1100003296A0001 /* CaptureOverlayController.swift */; };
-		D1000004296A0001 /* CaptureToolbarCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1100004296A0001 /* CaptureToolbarCoordinator.swift */; };
-		D2000001296A0001 /* MicrophoneRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2000002296A0001 /* MicrophoneRecorder.swift */; };
-		D2000001SYSAUDIO /* SystemAudioWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2000002SYSAUDIO /* SystemAudioWriter.swift */; };
-		D2000003296A0001 /* AudioMixer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2000004296A0001 /* AudioMixer.swift */; };
-		D2100001296A0001 /* GIFEncoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2200001296A0001 /* GIFEncoder.swift */; };
-		D2100002296A0001 /* GIFSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2200002296A0001 /* GIFSettingsTests.swift */; };
-		D2100003296A0001 /* RenderSettingsGIFTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2200003296A0001 /* RenderSettingsGIFTests.swift */; };
-		D2100004296A0001 /* GIFEncoderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2200004296A0001 /* GIFEncoderTests.swift */; };
-		D2100005296A0001 /* GenerationSettingsViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2200005296A0001 /* GenerationSettingsViewTests.swift */; };
-		D5100001296A0001 /* ClickScaleModifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5200001296A0001 /* ClickScaleModifierTests.swift */; };
-		E9000001296A0001 /* TransparentBackgroundFallbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9100001296A0001 /* TransparentBackgroundFallbackTests.swift */; };
-		E9000002296A0001 /* TransparentBackgroundFallback.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9100002296A0001 /* TransparentBackgroundFallback.swift */; };
-		E7000015296A0001 /* StartupCameraPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100015296A0001 /* StartupCameraPolicyTests.swift */; };
-		D3000001296A0001 /* SmoothedMouseDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3100001296A0001 /* SmoothedMouseDataSource.swift */; };
-		E7000004296A0001 /* StartupCameraPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100004296A0001 /* StartupCameraPolicy.swift */; };
-		D3000001VFRRECMG /* VFRRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3000002VFRRECMG /* VFRRecordingManager.swift */; };
-		D3000002296A0001 /* SmoothedMouseDataSourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3100002296A0001 /* SmoothedMouseDataSourceTests.swift */; };
-		D4000001296A0001 /* TimelineView+SegmentBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4000002296A0001 /* TimelineView+SegmentBlock.swift */; };
-		D4000001CFRFREAD /* CFRFrameReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4100001CFRFREAD /* CFRFrameReader.swift */; };
-		D5000001296A0001 /* Segments.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5000002296A0001 /* Segments.swift */; };
-		D6000001296A0001 /* LegacyTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6000002296A0001 /* LegacyTrack.swift */; };
-		D8000001296A0001 /* ExportEngine+Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8000002296A0001 /* ExportEngine+Helpers.swift */; };
-		D9000001296A0001 /* GeneratedTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9100001296A0001 /* GeneratedTimeline.swift */; };
-		DA000001296A0001 /* MicroTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA100001296A0001 /* MicroTracker.swift */; };
-		DA000002296A0001 /* MicroTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA100002296A0001 /* MicroTrackerTests.swift */; };
-		E0000001296A0001 /* AudioPreviewPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1000001296A0001 /* AudioPreviewPlayer.swift */; };
-		E2000001296A0001 /* SpringCursorSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3000001296A0001 /* SpringCursorSimulator.swift */; };
-		E6000001296A0001 /* Spacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000001296A0001 /* Spacing.swift */; };
-		E6000002296A0001 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000002296A0001 /* Typography.swift */; };
-		E6000003296A0001 /* DesignColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000003296A0001 /* DesignColors.swift */; };
-		E6000004296A0001 /* CornerRadius.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000004296A0001 /* CornerRadius.swift */; };
-		E6000005296A0001 /* DesignOpacity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000005296A0001 /* DesignOpacity.swift */; };
-		E6000006296A0001 /* AnimationTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000006296A0001 /* AnimationTokens.swift */; };
-		E6000007296A0001 /* Accessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000007296A0001 /* Accessibility.swift */; };
-		E6000010296A0001 /* ScreenizeButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000010296A0001 /* ScreenizeButtonStyles.swift */; };
-		E6000011296A0001 /* SectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000011296A0001 /* SectionHeader.swift */; };
-		E6000012296A0001 /* SliderWithField.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000012296A0001 /* SliderWithField.swift */; };
-		E6000013296A0001 /* SheetHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000013296A0001 /* SheetHeader.swift */; };
-		E6000014296A0001 /* DesignEmptyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000014296A0001 /* DesignEmptyState.swift */; };
-		E6000015296A0001 /* TimeCodeLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5000015296A0001 /* TimeCodeLabel.swift */; };
-		E7000001296A0001 /* ContinuousCameraTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100001296A0001 /* ContinuousCameraTypes.swift */; };
-		E7000002296A0001 /* WaypointGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100002296A0001 /* WaypointGenerator.swift */; };
-		E7000003296A0001 /* SpringDamperSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100003296A0001 /* SpringDamperSimulator.swift */; };
-		E7000005296A0001 /* ContinuousCameraGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100005296A0001 /* ContinuousCameraGenerator.swift */; };
-		E7000011296A0001 /* WaypointGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100011296A0001 /* WaypointGeneratorTests.swift */; };
-		E7000012296A0001 /* SpringDamperSimulatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100012296A0001 /* SpringDamperSimulatorTests.swift */; };
-		E7000014296A0001 /* ContinuousCameraGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7100014296A0001 /* ContinuousCameraGeneratorTests.swift */; };
-		F0000001296A0001 /* ScreenizeProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000001296A0001 /* ScreenizeProject.swift */; };
-		F0000002296A0001 /* MediaAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000002296A0001 /* MediaAsset.swift */; };
-		F0000003296A0001 /* CaptureMeta.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000003296A0001 /* CaptureMeta.swift */; };
-		F0000004296A0001 /* RenderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000004296A0001 /* RenderSettings.swift */; };
-		F0000005296A0001 /* ProjectManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000005296A0001 /* ProjectManager.swift */; };
-		F0000006296A0001 /* ProjectCreator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000006296A0001 /* ProjectCreator.swift */; };
-		F0000007296A0001 /* RenderSettingsPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000007296A0001 /* RenderSettingsPreset.swift */; };
-		F0000008296A0001 /* PresetManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000008296A0001 /* PresetManager.swift */; };
-		DC000001296A0001 /* GenerationSettingsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC000002296A0001 /* GenerationSettingsManager.swift */; };
-		F0000009296A0001 /* PackageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000009296A0001 /* PackageManager.swift */; };
-		F0000010296A0001 /* EasingCurve.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000010296A0001 /* EasingCurve.swift */; };
-		F0000011296A0001 /* Keyframe.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000011296A0001 /* Keyframe.swift */; };
-		F0000012296A0001 /* Track.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000012296A0001 /* Track.swift */; };
-		F0000013296A0001 /* Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000013296A0001 /* Timeline.swift */; };
-		F0000020296A0001 /* EvaluatedState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000020296A0001 /* EvaluatedState.swift */; };
-		F0000022296A0001 /* FrameEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000022296A0001 /* FrameEvaluator.swift */; };
-		F0000023296A0001 /* RenderContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000023296A0001 /* RenderContext.swift */; };
-		F0000024296A0001 /* TransformApplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000024296A0001 /* TransformApplicator.swift */; };
-		F0000025296A0001 /* EffectCompositor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000025296A0001 /* EffectCompositor.swift */; };
-		F0000026296A0001 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000026296A0001 /* Renderer.swift */; };
-		F0000027296A0001 /* PreviewCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000027296A0001 /* PreviewCache.swift */; };
-		F0000028296A0001 /* VideoFrameExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000028296A0001 /* VideoFrameExtractor.swift */; };
-		F0000029296A0001 /* PreviewEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000029296A0001 /* PreviewEngine.swift */; };
-		F000002A296A0001 /* ExportProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002A296A0001 /* ExportProgress.swift */; };
-		F000002B296A0001 /* ExportEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002B296A0001 /* ExportEngine.swift */; };
-		F000002C296A0001 /* MotionBlurSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002C296A0001 /* MotionBlurSettings.swift */; };
-		F000002D296A0001 /* BackgroundRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002D296A0001 /* BackgroundRenderer.swift */; };
-		F000002E296A0001 /* WindowTransformApplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002E296A0001 /* WindowTransformApplicator.swift */; };
-		F000002F296A0001 /* WindowEffectApplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F100002F296A0001 /* WindowEffectApplicator.swift */; };
-		DD000001296A0001 /* SettingControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD100001296A0001 /* SettingControls.swift */; };
-		DE000001296A0001 /* GenerationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE100001296A0001 /* GenerationSettingsView.swift */; };
-		DF000001296A0001 /* GenerationSettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF100001296A0001 /* GenerationSettingsWindowController.swift */; };
-		F0000030296A0001 /* TimeRulerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000030296A0001 /* TimeRulerView.swift */; };
-		F0000031296A0001 /* PlayheadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000031296A0001 /* PlayheadView.swift */; };
-		F0000034296A0001 /* TimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000034296A0001 /* TimelineView.swift */; };
-		F0000035296A0001 /* HorizontalScrollViewWithVerticalWheel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000035296A0001 /* HorizontalScrollViewWithVerticalWheel.swift */; };
-		F0000036296A0001 /* TrimHandleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000036296A0001 /* TrimHandleView.swift */; };
-		F0000044296A0001 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000044296A0001 /* InspectorView.swift */; };
-		F0000045296A0001 /* SettingsInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000045296A0001 /* SettingsInspector.swift */; };
-		F0000046296A0001 /* PresetPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000046296A0001 /* PresetPickerView.swift */; };
-		F0000050296A0001 /* PreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000050296A0001 /* PreviewView.swift */; };
-		F0000051296A0001 /* ExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000051296A0001 /* ExportView.swift */; };
-		F0000052296A0001 /* EditorMainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000052296A0001 /* EditorMainView.swift */; };
-		F0000053296A0001 /* KeyboardShortcutHelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000053296A0001 /* KeyboardShortcutHelpView.swift */; };
-		F0000060296A0001 /* EditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000060296A0001 /* EditorViewModel.swift */; };
-		F0000061296A0001 /* UndoStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000061296A0001 /* UndoStack.swift */; };
-		F0000070296A0001 /* KeyframeGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000070296A0001 /* KeyframeGenerator.swift */; };
-		F0000080296A0001 /* EditorEntryPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000080296A0001 /* EditorEntryPoint.swift */; };
-		F0000081296A0001 /* ScreenizeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000081296A0001 /* ScreenizeApp.swift */; };
-		F0000090296A0001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F1000090296A0001 /* Assets.xcassets */; };
-		F00000A0296A0001 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A0296A0001 /* AppState.swift */; };
-		F00000A1296A0001 /* GlobalHotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A1296A0001 /* GlobalHotkeyManager.swift */; };
-		F00000A2296A0001 /* Log.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A2296A0001 /* Log.swift */; };
-		F00000A3296A0001 /* CaptureSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A3296A0001 /* CaptureSettings.swift */; };
-		F00000A4296A0001 /* NavigationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A4296A0001 /* NavigationState.swift */; };
-		F00000A5296A0001 /* RecordingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000A5296A0001 /* RecordingState.swift */; };
-		F00000AF296A0001 /* Coordinates.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000AF296A0001 /* Coordinates.swift */; };
-		F00000B0296A0001 /* CaptureConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000B0296A0001 /* CaptureConfiguration.swift */; };
-		F00000B1296A0001 /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000B1296A0001 /* PermissionsManager.swift */; };
-		F00000B2296A0001 /* ScreenCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000B2296A0001 /* ScreenCaptureManager.swift */; };
-		F00000C0296A0001 /* MouseDataRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000C0296A0001 /* MouseDataRecorder.swift */; };
-		F00000C1296A0001 /* RecordingCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000C1296A0001 /* RecordingCoordinator.swift */; };
-		F00000C2296A0001 /* RecordingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000C2296A0001 /* RecordingSession.swift */; };
-		F00000C3296A0001 /* VideoWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000C3296A0001 /* VideoWriter.swift */; };
-		F00000CF296A0001 /* CFRRecordingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000CF296A0001 /* CFRRecordingManager.swift */; };
-		F00000D0296A0001 /* AccessibilityInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000D0296A0001 /* AccessibilityInspector.swift */; };
-		F00000D1296A0001 /* ClickDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000D1296A0001 /* ClickDetector.swift */; };
-		F00000D2296A0001 /* MouseTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000D2296A0001 /* MouseTracker.swift */; };
-		F00000E0296A0001 /* BackgroundStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000E0296A0001 /* BackgroundStyle.swift */; };
-		F00000E1296A0001 /* CaptureTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000E1296A0001 /* CaptureTarget.swift */; };
-		F00000E2296A0001 /* MouseEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000E2296A0001 /* MouseEvent.swift */; };
-		F00000E4296A0001 /* ClickType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000E4296A0001 /* ClickType.swift */; };
-		F00000F3296A0001 /* CountdownPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000F3296A0001 /* CountdownPanel.swift */; };
-		F0000100296A0001 /* WindowModeRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000100296A0001 /* WindowModeRenderer.swift */; };
-		F0000101296A0001 /* MouseDataConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000101296A0001 /* MouseDataConverter.swift */; };
-		F0000102296A0001 /* RenderPipelineFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000102296A0001 /* RenderPipelineFactory.swift */; };
-		F0000103296A0001 /* MousePositionInterpolator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000103296A0001 /* MousePositionInterpolator.swift */; };
-		F0000104296A0001 /* EventMonitorManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000104296A0001 /* EventMonitorManager.swift */; };
-		F0000105296A0001 /* ClickEventHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000105296A0001 /* ClickEventHandler.swift */; };
-		F0000106296A0001 /* ScrollEventHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000106296A0001 /* ScrollEventHandler.swift */; };
-		F0000107296A0001 /* KeyboardEventHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000107296A0001 /* KeyboardEventHandler.swift */; };
-		F0000108296A0001 /* DragEventHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1000108296A0001 /* DragEventHandler.swift */; };
-		F0A00001296A0001 /* EventStream.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A00001296A0001 /* EventStream.swift */; };
-		F0A00002296A0001 /* RecordingMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A00002296A0001 /* RecordingMetadata.swift */; };
-		F0A00003296A0001 /* EventStreamAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A00003296A0001 /* EventStreamAdapter.swift */; };
-		F0A00004296A0001 /* InteropBlock.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A00004296A0001 /* InteropBlock.swift */; };
-		F0A00005296A0001 /* EventStreamWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A00005296A0001 /* EventStreamWriter.swift */; };
-		F7000001296A0001 /* CursorImageProvider+HandCursors.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7100001296A0001 /* CursorImageProvider+HandCursors.swift */; };
-		FD0000B5296A0001 /* ColorSpaceConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD1000B5296A0001 /* ColorSpaceConstants.swift */; };
-		FE0000A1296A0001 /* FrameEvaluator+Transform.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000A1296A0001 /* FrameEvaluator+Transform.swift */; };
-		FE0000A2296A0001 /* FrameEvaluator+Cursor.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000A2296A0001 /* FrameEvaluator+Cursor.swift */; };
-		FE0000A3296A0001 /* FrameEvaluator+Keystroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000A3296A0001 /* FrameEvaluator+Keystroke.swift */; };
-		FE0000A4296A0001 /* FrameEvaluator+ClickState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000A4296A0001 /* FrameEvaluator+ClickState.swift */; };
-		FE0000B1296A0001 /* PreviewEngine+Setup.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000B1296A0001 /* PreviewEngine+Setup.swift */; };
-		FE0000B2296A0001 /* PreviewEngine+Playback.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000B2296A0001 /* PreviewEngine+Playback.swift */; };
-		FE0000B3296A0001 /* PreviewEngine+Timeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000B3296A0001 /* PreviewEngine+Timeline.swift */; };
-		FE0000C1296A0001 /* ExportEngine+VideoExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000C1296A0001 /* ExportEngine+VideoExport.swift */; };
-		FE0000C2296A0001 /* ExportEngine+GIFExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1000C2296A0001 /* ExportEngine+GIFExport.swift */; };
+		0585ECC19B65B1B7E5394450 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7E8E5D970996D31D897DD74F /* Assets.xcassets */; };
+		05DA25F9D41E3CF3544D9F1B /* ScriptPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFC796CABB69AC9FDB504F2C /* ScriptPanel.swift */; };
+		05EC5688DE1417063F4E4AA2 /* StreamWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FFE31CBB6867A2FCCFB5FD0 /* StreamWriter.swift */; };
+		07CD13EB30EC11EBFFFE505A /* PointerOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681B4D08773FFF288049A38D /* PointerOverlay.swift */; };
+		0A06672C107CE43DB21267A2 /* ControlGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B29F8D296925AA8C72FFCFF /* ControlGeometry.swift */; };
+		0BFFF72795481442034EB33A /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97C8521D590C5218CE8FA1DF /* Tools.swift */; };
+		16C06B9DB2EE0C2638D3E84A /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E55350425CE10A585FA68E /* Movie.swift */; };
+		19CF8294EBF362B23C4A0E04 /* Source.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47212F160A35415035A45E4A /* Source.swift */; };
+		214FD02F1C92F6534C144507 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = E677EDA2BEF9703440321AB0 /* Project.swift */; };
+		2677277E6280B06DBF8A3E74 /* CameraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACC10AD70F19925570FBEBE8 /* CameraTests.swift */; };
+		38202EAF9AE4420525C381E3 /* Replay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476C1FE14567B55F0B12C08B /* Replay.swift */; };
+		38E1163B6E3A2FAD8DC26FCD /* InspectorPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55F337D5A9997C8CEED1E71A /* InspectorPanel.swift */; };
+		4A3B60D4101EA095FF51BCEA /* Rehearsal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5D740AD12FEEFEDE0045318 /* Rehearsal.swift */; };
+		59D2272B61A6D567D18718C5 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608BCA1F023EF8D8AE40533F /* StudioView.swift */; };
+		5C7F893EB467FCB97FC89EA1 /* StudioTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51B0BF0DE7FD73A2231C3DB3 /* StudioTests.swift */; };
+		628F82ED3D843E32452A988A /* PointerTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B97677EF4785FA5F0172CE0 /* PointerTrack.swift */; };
+		64D853986A50FA5F88D82C6B /* CommandService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A63B8002DA0EC07167E518 /* CommandService.swift */; };
+		65893006CFBA893030100E00 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F18E06DA59C250B2F27ADD /* Import.swift */; };
+		682F42A706E040678C50CC9D /* StreamWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FFE31CBB6867A2FCCFB5FD0 /* StreamWriter.swift */; };
+		68489F127ED3F96A16DF7C07 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57D2EA24B910C6833966304 /* Camera.swift */; };
+		7F4ED9A74E3CCFE5FE52E8F2 /* Source.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47212F160A35415035A45E4A /* Source.swift */; };
+		80E970CB6C92513804F58F36 /* Stdio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 155B6DFBAA9E3A7A1633D645 /* Stdio.swift */; };
+		83BCB83FBC7124478B69E585 /* SoftwareRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6096815DD1AB4962E905D36A /* SoftwareRender.swift */; };
+		87C68C26DD8AFDCF6BB601DA /* Scenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2924A6F0649C0B1F4AA23285 /* Scenario.swift */; };
+		9183F43BA512F1820063327D /* Compositor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE86250CEC36C5D89EDC3A4 /* Compositor.swift */; };
+		94DFF40431925E9C03521A13 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27F18E06DA59C250B2F27ADD /* Import.swift */; };
+		958AEE238EC47223B5B651FE /* Replay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476C1FE14567B55F0B12C08B /* Replay.swift */; };
+		96D351A1C74B86CF54F9C4D0 /* ControlGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B29F8D296925AA8C72FFCFF /* ControlGeometry.swift */; };
+		97DF2BAEFE3D78A7D2589D3F /* Compositor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE86250CEC36C5D89EDC3A4 /* Compositor.swift */; };
+		99859850943B9B4472B0BDC5 /* Tools.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97C8521D590C5218CE8FA1DF /* Tools.swift */; };
+		A39724A3B6E8D4006E4B83B8 /* Scenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2924A6F0649C0B1F4AA23285 /* Scenario.swift */; };
+		A399A6EC0A827B1280CADF70 /* CaptureSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856B31D2617BBE64232D75D0 /* CaptureSession.swift */; };
+		A4FD1D0CBF68DC4E54E6EFA0 /* SoftwareRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6096815DD1AB4962E905D36A /* SoftwareRender.swift */; };
+		A78191AE0249427CF1C48DAF /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1E55350425CE10A585FA68E /* Movie.swift */; };
+		A7C02A50E6375FF844EB4E67 /* TimelineStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2C2217909F1A94BEA1DADB /* TimelineStrip.swift */; };
+		A89BC080CB1673EC30B5940F /* ProjectStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC11D27E1B32C29D73E4A08 /* ProjectStore.swift */; };
+		A99008263BA7F8F7B07F040C /* ProjectStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FC11D27E1B32C29D73E4A08 /* ProjectStore.swift */; };
+		AB4601B147079F7C5AAAFDC4 /* PointerTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B97677EF4785FA5F0172CE0 /* PointerTrack.swift */; };
+		AE9A7653FAAE78A531CB7010 /* AgentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C6B6617BB3A400525B8EA90 /* AgentTests.swift */; };
+		C7518E23E5F178F9ED509D26 /* CommandService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04A63B8002DA0EC07167E518 /* CommandService.swift */; };
+		C7D754E997A5AE203AE01FAE /* Rehearsal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5D740AD12FEEFEDE0045318 /* Rehearsal.swift */; };
+		D1080812F694729A5ACF6A03 /* CaptureSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856B31D2617BBE64232D75D0 /* CaptureSession.swift */; };
+		D44A5CB43D64CDF3741C249C /* StudioModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F13AB238F53D7AD5D292F516 /* StudioModel.swift */; };
+		EB0F7440355C13A8D7B37F2E /* ScreenizeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2E0001559EFF56E5A747AA9 /* ScreenizeApp.swift */; };
+		EBCA4882A40A5A475A772183 /* Stdio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 155B6DFBAA9E3A7A1633D645 /* Stdio.swift */; };
+		EFD324270800F70B550BB774 /* CaptureSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8651FB3E6865880F58B3861C /* CaptureSheet.swift */; };
+		F7E26B7213CD15120D8A7889 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = E677EDA2BEF9703440321AB0 /* Project.swift */; };
+		FF163AEC6FECC3D315152DB6 /* PointerOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 681B4D08773FFF288049A38D /* PointerOverlay.swift */; };
+		FFA30607A3F6BB5E3BA727E6 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57D2EA24B910C6833966304 /* Camera.swift */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		AD800020296A0001 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = F3000000296A0001 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = F0C00000296A0001;
-			remoteInfo = Screenize;
-		};
-/* End PBXContainerItemProxy section */
-
 /* Begin PBXFileReference section */
-		B4000002296A0001 /* SegmentPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentPlanner.swift; sourceTree = "<group>"; };
-		A0000002296A0001 /* SegmentSpringSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentSpringSimulator.swift; sourceTree = "<group>"; };
-		B4000004296A0001 /* SegmentCameraGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentCameraGenerator.swift; sourceTree = "<group>"; };
-		DB000002296A0001 /* GenerationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettings.swift; sourceTree = "<group>"; };
-		2A626F2E2F2A280000510712 /* SparkleController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SparkleController.swift; sourceTree = "<group>"; };
-		2A626F2F2F2A280000510712 /* CheckForUpdatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckForUpdatesView.swift; sourceTree = "<group>"; };
-		A11000A0296A0001 /* PermissionWizardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionWizardViewModel.swift; sourceTree = "<group>"; };
-		A11000A1296A0001 /* PermissionSetupWizardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionSetupWizardView.swift; sourceTree = "<group>"; };
-		A11000A3296A0001 /* PermissionStatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionStatusBadge.swift; sourceTree = "<group>"; };
-		A1F10001296A0001 /* L10nTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10nTests.swift; sourceTree = "<group>"; };
-		A1F10002296A0001 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
-		A1F10004296A0001 /* L10n+Display.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "L10n+Display.swift"; sourceTree = "<group>"; };
-		F10000A6296A0001 /* AppLanguageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLanguageManager.swift; sourceTree = "<group>"; };
-		F10000A8296A0001 /* GeneralSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralSettingsView.swift; sourceTree = "<group>"; };
-		FA100001296A0001 /* GeneralSettingsViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralSettingsViewTests.swift; sourceTree = "<group>"; };
-		A1F10003296A0001 /* Localizable.strings */ = {isa = PBXVariantGroup; children = (
-			A1F10003296A1001 /* en */,
-			A1F10003296A1002 /* fr */,
-			A1F10003296A1003 /* de */,
-			A1F10003296A1004 /* zh-Hans */,
-			A1F10003296A1005 /* ko */,
-			A1F10003296A1006 /* ja */,
-		); name = Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1001 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1002 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1003 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1004 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = zh-Hans; path = zh-Hans.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1005 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A1F10003296A1006 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
-		A2000002296A0001 /* EditorViewModel+Clipboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditorViewModel+Clipboard.swift"; sourceTree = "<group>"; };
-		A3100001296A0001 /* DeadZoneTargetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadZoneTargetTests.swift; sourceTree = "<group>"; };
-		A4100001296A0001 /* DeadZoneTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeadZoneTarget.swift; sourceTree = "<group>"; };
-		A5100001296A0001 /* AdaptiveResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveResponse.swift; sourceTree = "<group>"; };
-		A6100001296A0001 /* AdaptiveResponseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveResponseTests.swift; sourceTree = "<group>"; };
-		A7100001296A0001 /* SegmentCameraGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentCameraGeneratorTests.swift; sourceTree = "<group>"; };
-		A8100001296A0001 /* SegmentSpringSimulatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentSpringSimulatorTests.swift; sourceTree = "<group>"; };
-		A9100001296A0001 /* SegmentPlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentPlannerTests.swift; sourceTree = "<group>"; };
-		EC100001296A0001 /* SpringSimulationCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringSimulationCache.swift; sourceTree = "<group>"; };
-		EC100002296A0001 /* SpringSimulationCacheTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringSimulationCacheTests.swift; sourceTree = "<group>"; };
-		AB000001296A0001 /* UnifiedEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedEvent.swift; sourceTree = "<group>"; };
-		AB000002296A0001 /* UserIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserIntent.swift; sourceTree = "<group>"; };
-		AB000003296A0001 /* Scene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scene.swift; sourceTree = "<group>"; };
-		AB000004296A0001 /* ShotPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPlan.swift; sourceTree = "<group>"; };
-		AB000006296A0001 /* TimedTransform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimedTransform.swift; sourceTree = "<group>"; };
-		AD100010296A0001 /* EventTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTimeline.swift; sourceTree = "<group>"; };
-		AD100011296A0001 /* IntentClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentClassifier.swift; sourceTree = "<group>"; };
-		AD100020296A0001 /* ScreenizeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScreenizeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		AD100021296A0001 /* MockMouseDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockMouseDataSource.swift; sourceTree = "<group>"; };
-		AD100022296A0001 /* EventTimelineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventTimelineTests.swift; sourceTree = "<group>"; };
-		AD100023296A0001 /* IntentClassifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntentClassifierTests.swift; sourceTree = "<group>"; };
-		AE100002296A0001 /* ShotPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPlanner.swift; sourceTree = "<group>"; };
-		AF100002296A0001 /* ShotPlannerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPlannerTests.swift; sourceTree = "<group>"; };
-		B1100010296A0001 /* TimelineView+MultiMove.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimelineView+MultiMove.swift"; sourceTree = "<group>"; };
-		B2100002296A0001 /* CursorTrackEmitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorTrackEmitter.swift; sourceTree = "<group>"; };
-		B2100003296A0001 /* KeystrokeTrackEmitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeystrokeTrackEmitter.swift; sourceTree = "<group>"; };
-		B3100002296A0001 /* CursorTrackEmitterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorTrackEmitterTests.swift; sourceTree = "<group>"; };
-		B3100003296A0001 /* KeystrokeTrackEmitterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeystrokeTrackEmitterTests.swift; sourceTree = "<group>"; };
-		B5100001296A0001 /* EasingCurveTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EasingCurveTests.swift; sourceTree = "<group>"; };
-		C0100001296A0001 /* InspectorView+CameraSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InspectorView+CameraSection.swift"; sourceTree = "<group>"; };
-		C1100001296A0001 /* InspectorView+SegmentBindings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InspectorView+SegmentBindings.swift"; sourceTree = "<group>"; };
-		C2100001296A0001 /* CursorImageProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CursorImageProvider.swift; sourceTree = "<group>"; };
-		C3000002296A0001 /* EditorViewModel+SmartGeneration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditorViewModel+SmartGeneration.swift"; sourceTree = "<group>"; };
-		C4000002296A0001 /* EditorViewModel+SegmentOperations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditorViewModel+SegmentOperations.swift"; sourceTree = "<group>"; };
-		C5000002296A0001 /* TimelineView+Gestures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimelineView+Gestures.swift"; sourceTree = "<group>"; };
-		C6100001296A0001 /* MainWelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWelcomeView.swift; sourceTree = "<group>"; };
-		C7100001296A0001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		C7A2A0AC4BE1F8D342436D05 /* VideoFrameAnalyzer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VideoFrameAnalyzer.swift; sourceTree = "<group>"; };
-		C8100001296A0001 /* EventStreamAdapterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStreamAdapterTests.swift; sourceTree = "<group>"; };
-		C9100001296A0001 /* DisplayLinkDriver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayLinkDriver.swift; sourceTree = "<group>"; };
-		C9100002296A0001 /* SequentialFrameReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SequentialFrameReader.swift; sourceTree = "<group>"; };
-		C9100003296A0001 /* ScrubController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrubController.swift; sourceTree = "<group>"; };
-		C9100004296A0001 /* RenderCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderCoordinator.swift; sourceTree = "<group>"; };
-		CA100001296A0001 /* PreviewTextureCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewTextureCache.swift; sourceTree = "<group>"; };
-		CA100002296A0001 /* MetalPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalPreviewView.swift; sourceTree = "<group>"; };
-		CB100001296A0001 /* ExportView+Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExportView+Settings.swift"; sourceTree = "<group>"; };
-		CC100001296A0001 /* GeneratorPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratorPanelView.swift; sourceTree = "<group>"; };
-		D1100001296A0001 /* CaptureMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureMode.swift; sourceTree = "<group>"; };
-		D1100002296A0001 /* CaptureToolbarPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureToolbarPanel.swift; sourceTree = "<group>"; };
-		D1100003296A0001 /* CaptureOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureOverlayController.swift; sourceTree = "<group>"; };
-		D1100004296A0001 /* CaptureToolbarCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureToolbarCoordinator.swift; sourceTree = "<group>"; };
-		D2000002296A0001 /* MicrophoneRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneRecorder.swift; sourceTree = "<group>"; };
-		D2000002SYSAUDIO /* SystemAudioWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioWriter.swift; sourceTree = "<group>"; };
-		D2000004296A0001 /* AudioMixer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMixer.swift; sourceTree = "<group>"; };
-		D2200001296A0001 /* GIFEncoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFEncoder.swift; sourceTree = "<group>"; };
-		D2200002296A0001 /* GIFSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFSettingsTests.swift; sourceTree = "<group>"; };
-		D2200003296A0001 /* RenderSettingsGIFTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderSettingsGIFTests.swift; sourceTree = "<group>"; };
-		D2200004296A0001 /* GIFEncoderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFEncoderTests.swift; sourceTree = "<group>"; };
-		D2200005296A0001 /* GenerationSettingsViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettingsViewTests.swift; sourceTree = "<group>"; };
-		D5200001296A0001 /* ClickScaleModifierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickScaleModifierTests.swift; sourceTree = "<group>"; };
-		E9100001296A0001 /* TransparentBackgroundFallbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransparentBackgroundFallbackTests.swift; sourceTree = "<group>"; };
-		E9100002296A0001 /* TransparentBackgroundFallback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransparentBackgroundFallback.swift; sourceTree = "<group>"; };
-		D3000002VFRRECMG /* VFRRecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VFRRecordingManager.swift; sourceTree = "<group>"; };
-		D3100001296A0001 /* SmoothedMouseDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothedMouseDataSource.swift; sourceTree = "<group>"; };
-		D3100002296A0001 /* SmoothedMouseDataSourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmoothedMouseDataSourceTests.swift; sourceTree = "<group>"; };
-		D4000002296A0001 /* TimelineView+SegmentBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimelineView+SegmentBlock.swift"; sourceTree = "<group>"; };
-		D4100001CFRFREAD /* CFRFrameReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CFRFrameReader.swift; sourceTree = "<group>"; };
-		D5000002296A0001 /* Segments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Segments.swift; sourceTree = "<group>"; };
-		D6000002296A0001 /* LegacyTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyTrack.swift; sourceTree = "<group>"; };
-		D8000002296A0001 /* ExportEngine+Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExportEngine+Helpers.swift"; sourceTree = "<group>"; };
-		D9100001296A0001 /* GeneratedTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneratedTimeline.swift; sourceTree = "<group>"; };
-		DA100001296A0001 /* MicroTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicroTracker.swift; sourceTree = "<group>"; };
-		DA100002296A0001 /* MicroTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicroTrackerTests.swift; sourceTree = "<group>"; };
-		E1000001296A0001 /* AudioPreviewPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPreviewPlayer.swift; sourceTree = "<group>"; };
-		E3000001296A0001 /* SpringCursorSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringCursorSimulator.swift; sourceTree = "<group>"; };
-		E5000001296A0001 /* Spacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spacing.swift; sourceTree = "<group>"; };
-		E5000002296A0001 /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
-		E5000003296A0001 /* DesignColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignColors.swift; sourceTree = "<group>"; };
-		E5000004296A0001 /* CornerRadius.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CornerRadius.swift; sourceTree = "<group>"; };
-		E5000005296A0001 /* DesignOpacity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignOpacity.swift; sourceTree = "<group>"; };
-		E5000006296A0001 /* AnimationTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationTokens.swift; sourceTree = "<group>"; };
-		E5000007296A0001 /* Accessibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Accessibility.swift; sourceTree = "<group>"; };
-		E5000010296A0001 /* ScreenizeButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenizeButtonStyles.swift; sourceTree = "<group>"; };
-		E5000011296A0001 /* SectionHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionHeader.swift; sourceTree = "<group>"; };
-		E5000012296A0001 /* SliderWithField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SliderWithField.swift; sourceTree = "<group>"; };
-		E5000013296A0001 /* SheetHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetHeader.swift; sourceTree = "<group>"; };
-		E5000014296A0001 /* DesignEmptyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignEmptyState.swift; sourceTree = "<group>"; };
-		E5000015296A0001 /* TimeCodeLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeCodeLabel.swift; sourceTree = "<group>"; };
-		E7100001296A0001 /* ContinuousCameraTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuousCameraTypes.swift; sourceTree = "<group>"; };
-		E7100002296A0001 /* WaypointGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaypointGenerator.swift; sourceTree = "<group>"; };
-		E7100003296A0001 /* SpringDamperSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringDamperSimulator.swift; sourceTree = "<group>"; };
-		E7100004296A0001 /* StartupCameraPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupCameraPolicy.swift; sourceTree = "<group>"; };
-		E7100005296A0001 /* ContinuousCameraGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuousCameraGenerator.swift; sourceTree = "<group>"; };
-		E7100011296A0001 /* WaypointGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaypointGeneratorTests.swift; sourceTree = "<group>"; };
-		E7100012296A0001 /* SpringDamperSimulatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpringDamperSimulatorTests.swift; sourceTree = "<group>"; };
-		E7100014296A0001 /* ContinuousCameraGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuousCameraGeneratorTests.swift; sourceTree = "<group>"; };
-		E7100015296A0001 /* StartupCameraPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupCameraPolicyTests.swift; sourceTree = "<group>"; };
-		F0A00000296A0001 /* Screenize.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Screenize.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		F1000001296A0001 /* ScreenizeProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenizeProject.swift; sourceTree = "<group>"; };
-		F1000002296A0001 /* MediaAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaAsset.swift; sourceTree = "<group>"; };
-		F1000003296A0001 /* CaptureMeta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureMeta.swift; sourceTree = "<group>"; };
-		F1000004296A0001 /* RenderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderSettings.swift; sourceTree = "<group>"; };
-		F1000005296A0001 /* ProjectManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectManager.swift; sourceTree = "<group>"; };
-		F1000006296A0001 /* ProjectCreator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectCreator.swift; sourceTree = "<group>"; };
-		F1000007296A0001 /* RenderSettingsPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderSettingsPreset.swift; sourceTree = "<group>"; };
-		F1000008296A0001 /* PresetManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetManager.swift; sourceTree = "<group>"; };
-		DC000002296A0001 /* GenerationSettingsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettingsManager.swift; sourceTree = "<group>"; };
-		F1000009296A0001 /* PackageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackageManager.swift; sourceTree = "<group>"; };
-		F1000010296A0001 /* EasingCurve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EasingCurve.swift; sourceTree = "<group>"; };
-		F1000011296A0001 /* Keyframe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keyframe.swift; sourceTree = "<group>"; };
-		F1000012296A0001 /* Track.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Track.swift; sourceTree = "<group>"; };
-		F1000013296A0001 /* Timeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Timeline.swift; sourceTree = "<group>"; };
-		F1000020296A0001 /* EvaluatedState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EvaluatedState.swift; sourceTree = "<group>"; };
-		F1000022296A0001 /* FrameEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameEvaluator.swift; sourceTree = "<group>"; };
-		F1000023296A0001 /* RenderContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderContext.swift; sourceTree = "<group>"; };
-		F1000024296A0001 /* TransformApplicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransformApplicator.swift; sourceTree = "<group>"; };
-		F1000025296A0001 /* EffectCompositor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EffectCompositor.swift; sourceTree = "<group>"; };
-		F1000026296A0001 /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
-		F1000027296A0001 /* PreviewCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewCache.swift; sourceTree = "<group>"; };
-		F1000028296A0001 /* VideoFrameExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoFrameExtractor.swift; sourceTree = "<group>"; };
-		F1000029296A0001 /* PreviewEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewEngine.swift; sourceTree = "<group>"; };
-		F100002A296A0001 /* ExportProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportProgress.swift; sourceTree = "<group>"; };
-		F100002B296A0001 /* ExportEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportEngine.swift; sourceTree = "<group>"; };
-		F100002C296A0001 /* MotionBlurSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionBlurSettings.swift; sourceTree = "<group>"; };
-		F100002D296A0001 /* BackgroundRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundRenderer.swift; sourceTree = "<group>"; };
-		F100002E296A0001 /* WindowTransformApplicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowTransformApplicator.swift; sourceTree = "<group>"; };
-		F100002F296A0001 /* WindowEffectApplicator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowEffectApplicator.swift; sourceTree = "<group>"; };
-		DD100001296A0001 /* SettingControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingControls.swift; sourceTree = "<group>"; };
-		DE100001296A0001 /* GenerationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettingsView.swift; sourceTree = "<group>"; };
-		DF100001296A0001 /* GenerationSettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GenerationSettingsWindowController.swift; sourceTree = "<group>"; };
-		F1000030296A0001 /* TimeRulerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeRulerView.swift; sourceTree = "<group>"; };
-		F1000031296A0001 /* PlayheadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayheadView.swift; sourceTree = "<group>"; };
-		F1000034296A0001 /* TimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineView.swift; sourceTree = "<group>"; };
-		F1000035296A0001 /* HorizontalScrollViewWithVerticalWheel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HorizontalScrollViewWithVerticalWheel.swift; sourceTree = "<group>"; };
-		F1000036296A0001 /* TrimHandleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrimHandleView.swift; sourceTree = "<group>"; };
-		F1000044296A0001 /* InspectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorView.swift; sourceTree = "<group>"; };
-		F1000045296A0001 /* SettingsInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsInspector.swift; sourceTree = "<group>"; };
-		F1000046296A0001 /* PresetPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetPickerView.swift; sourceTree = "<group>"; };
-		F1000050296A0001 /* PreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewView.swift; sourceTree = "<group>"; };
-		F1000051296A0001 /* ExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportView.swift; sourceTree = "<group>"; };
-		F1000052296A0001 /* EditorMainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorMainView.swift; sourceTree = "<group>"; };
-		F1000053296A0001 /* KeyboardShortcutHelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardShortcutHelpView.swift; sourceTree = "<group>"; };
-		F1000060296A0001 /* EditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorViewModel.swift; sourceTree = "<group>"; };
-		F1000061296A0001 /* UndoStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UndoStack.swift; sourceTree = "<group>"; };
-		F1000070296A0001 /* KeyframeGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyframeGenerator.swift; sourceTree = "<group>"; };
-		F1000080296A0001 /* EditorEntryPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorEntryPoint.swift; sourceTree = "<group>"; };
-		F1000081296A0001 /* ScreenizeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenizeApp.swift; sourceTree = "<group>"; };
-		F1000090296A0001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		F1000091296A0001 /* Screenize.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Screenize.entitlements; sourceTree = "<group>"; };
-		F10000A0296A0001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		F10000A1296A0001 /* GlobalHotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotkeyManager.swift; sourceTree = "<group>"; };
-		F10000A2296A0001 /* Log.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
-		F10000A3296A0001 /* CaptureSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSettings.swift; sourceTree = "<group>"; };
-		F10000A4296A0001 /* NavigationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationState.swift; sourceTree = "<group>"; };
-		F10000A5296A0001 /* RecordingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingState.swift; sourceTree = "<group>"; };
-		F10000AF296A0001 /* Coordinates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinates.swift; sourceTree = "<group>"; };
-		F10000B0296A0001 /* CaptureConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureConfiguration.swift; sourceTree = "<group>"; };
-		F10000B1296A0001 /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
-		F10000B2296A0001 /* ScreenCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureManager.swift; sourceTree = "<group>"; };
-		F10000C0296A0001 /* MouseDataRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseDataRecorder.swift; sourceTree = "<group>"; };
-		F10000C1296A0001 /* RecordingCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingCoordinator.swift; sourceTree = "<group>"; };
-		F10000C2296A0001 /* RecordingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingSession.swift; sourceTree = "<group>"; };
-		F10000C3296A0001 /* VideoWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoWriter.swift; sourceTree = "<group>"; };
-		F10000CF296A0001 /* CFRRecordingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CFRRecordingManager.swift; sourceTree = "<group>"; };
-		F10000D0296A0001 /* AccessibilityInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityInspector.swift; sourceTree = "<group>"; };
-		F10000D1296A0001 /* ClickDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickDetector.swift; sourceTree = "<group>"; };
-		F10000D2296A0001 /* MouseTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseTracker.swift; sourceTree = "<group>"; };
-		F10000E0296A0001 /* BackgroundStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundStyle.swift; sourceTree = "<group>"; };
-		F10000E1296A0001 /* CaptureTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureTarget.swift; sourceTree = "<group>"; };
-		F10000E2296A0001 /* MouseEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseEvent.swift; sourceTree = "<group>"; };
-		F10000E4296A0001 /* ClickType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickType.swift; sourceTree = "<group>"; };
-		F10000F3296A0001 /* CountdownPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownPanel.swift; sourceTree = "<group>"; };
-		F1000100296A0001 /* WindowModeRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowModeRenderer.swift; sourceTree = "<group>"; };
-		F1000101296A0001 /* MouseDataConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseDataConverter.swift; sourceTree = "<group>"; };
-		F1000102296A0001 /* RenderPipelineFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderPipelineFactory.swift; sourceTree = "<group>"; };
-		F1000103296A0001 /* MousePositionInterpolator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MousePositionInterpolator.swift; sourceTree = "<group>"; };
-		F1000104296A0001 /* EventMonitorManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventMonitorManager.swift; sourceTree = "<group>"; };
-		F1000105296A0001 /* ClickEventHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickEventHandler.swift; sourceTree = "<group>"; };
-		F1000106296A0001 /* ScrollEventHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollEventHandler.swift; sourceTree = "<group>"; };
-		F1000107296A0001 /* KeyboardEventHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardEventHandler.swift; sourceTree = "<group>"; };
-		F1000108296A0001 /* DragEventHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DragEventHandler.swift; sourceTree = "<group>"; };
-		F1A00001296A0001 /* EventStream.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStream.swift; sourceTree = "<group>"; };
-		F1A00002296A0001 /* RecordingMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingMetadata.swift; sourceTree = "<group>"; };
-		F1A00003296A0001 /* EventStreamAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStreamAdapter.swift; sourceTree = "<group>"; };
-		F1A00004296A0001 /* InteropBlock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteropBlock.swift; sourceTree = "<group>"; };
-		F1A00005296A0001 /* EventStreamWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStreamWriter.swift; sourceTree = "<group>"; };
-		F7100001296A0001 /* CursorImageProvider+HandCursors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CursorImageProvider+HandCursors.swift"; sourceTree = "<group>"; };
-		FD1000B5296A0001 /* ColorSpaceConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorSpaceConstants.swift; sourceTree = "<group>"; };
-		FE1000A1296A0001 /* FrameEvaluator+Transform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FrameEvaluator+Transform.swift"; sourceTree = "<group>"; };
-		FE1000A2296A0001 /* FrameEvaluator+Cursor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FrameEvaluator+Cursor.swift"; sourceTree = "<group>"; };
-		FE1000A3296A0001 /* FrameEvaluator+Keystroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FrameEvaluator+Keystroke.swift"; sourceTree = "<group>"; };
-		FE1000A4296A0001 /* FrameEvaluator+ClickState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FrameEvaluator+ClickState.swift"; sourceTree = "<group>"; };
-		FE1000B1296A0001 /* PreviewEngine+Setup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PreviewEngine+Setup.swift"; sourceTree = "<group>"; };
-		FE1000B2296A0001 /* PreviewEngine+Playback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PreviewEngine+Playback.swift"; sourceTree = "<group>"; };
-		FE1000B3296A0001 /* PreviewEngine+Timeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PreviewEngine+Timeline.swift"; sourceTree = "<group>"; };
-		FE1000C1296A0001 /* ExportEngine+VideoExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExportEngine+VideoExport.swift"; sourceTree = "<group>"; };
-		FE1000C2296A0001 /* ExportEngine+GIFExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExportEngine+GIFExport.swift"; sourceTree = "<group>"; };
+		04A63B8002DA0EC07167E518 /* CommandService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandService.swift; sourceTree = "<group>"; };
+		0C6B6617BB3A400525B8EA90 /* AgentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentTests.swift; sourceTree = "<group>"; };
+		155B6DFBAA9E3A7A1633D645 /* Stdio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stdio.swift; sourceTree = "<group>"; };
+		27F18E06DA59C250B2F27ADD /* Import.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Import.swift; sourceTree = "<group>"; };
+		2924A6F0649C0B1F4AA23285 /* Scenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scenario.swift; sourceTree = "<group>"; };
+		3B97677EF4785FA5F0172CE0 /* PointerTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointerTrack.swift; sourceTree = "<group>"; };
+		3FFE31CBB6867A2FCCFB5FD0 /* StreamWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamWriter.swift; sourceTree = "<group>"; };
+		47212F160A35415035A45E4A /* Source.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source.swift; sourceTree = "<group>"; };
+		476C1FE14567B55F0B12C08B /* Replay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Replay.swift; sourceTree = "<group>"; };
+		51B0BF0DE7FD73A2231C3DB3 /* StudioTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioTests.swift; sourceTree = "<group>"; };
+		55F337D5A9997C8CEED1E71A /* InspectorPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectorPanel.swift; sourceTree = "<group>"; };
+		608BCA1F023EF8D8AE40533F /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioView.swift; sourceTree = "<group>"; };
+		6096815DD1AB4962E905D36A /* SoftwareRender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoftwareRender.swift; sourceTree = "<group>"; };
+		681B4D08773FFF288049A38D /* PointerOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointerOverlay.swift; sourceTree = "<group>"; };
+		7B29F8D296925AA8C72FFCFF /* ControlGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlGeometry.swift; sourceTree = "<group>"; };
+		7E8E5D970996D31D897DD74F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8056AE7EC5291E91EB97B22B /* ScreenizeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScreenizeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		856B31D2617BBE64232D75D0 /* CaptureSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSession.swift; sourceTree = "<group>"; };
+		8651FB3E6865880F58B3861C /* CaptureSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureSheet.swift; sourceTree = "<group>"; };
+		97C8521D590C5218CE8FA1DF /* Tools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tools.swift; sourceTree = "<group>"; };
+		9FC11D27E1B32C29D73E4A08 /* ProjectStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectStore.swift; sourceTree = "<group>"; };
+		A5D740AD12FEEFEDE0045318 /* Rehearsal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rehearsal.swift; sourceTree = "<group>"; };
+		ACC10AD70F19925570FBEBE8 /* CameraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraTests.swift; sourceTree = "<group>"; };
+		AE2C2217909F1A94BEA1DADB /* TimelineStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineStrip.swift; sourceTree = "<group>"; };
+		AEE86250CEC36C5D89EDC3A4 /* Compositor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Compositor.swift; sourceTree = "<group>"; };
+		C1E55350425CE10A585FA68E /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		C3A8037EBB792152FCCA7FD9 /* Screenize.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Screenize.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C57D2EA24B910C6833966304 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
+		CFC796CABB69AC9FDB504F2C /* ScriptPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptPanel.swift; sourceTree = "<group>"; };
+		E677EDA2BEF9703440321AB0 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		F13AB238F53D7AD5D292F516 /* StudioModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudioModel.swift; sourceTree = "<group>"; };
+		F2E0001559EFF56E5A747AA9 /* ScreenizeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenizeApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFrameworksBuildPhase section */
-		AD400021296A0001 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		F0B00000296A0001 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2A626F2C2F2A24C100510712 /* Sparkle in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
 /* Begin PBXGroup section */
-		1A210DB0FB901E8551815099 /* Analysis */ = {
+		0439730925C3D7D65329849D /* Studio */ = {
 			isa = PBXGroup;
 			children = (
-				C7A2A0AC4BE1F8D342436D05 /* VideoFrameAnalyzer.swift */,
+				8651FB3E6865880F58B3861C /* CaptureSheet.swift */,
+				55F337D5A9997C8CEED1E71A /* InspectorPanel.swift */,
+				CFC796CABB69AC9FDB504F2C /* ScriptPanel.swift */,
+				F13AB238F53D7AD5D292F516 /* StudioModel.swift */,
+				608BCA1F023EF8D8AE40533F /* StudioView.swift */,
+				AE2C2217909F1A94BEA1DADB /* TimelineStrip.swift */,
 			);
-			path = Analysis;
+			path = Studio;
 			sourceTree = "<group>";
 		};
-		A12000A0296A0001 /* Onboarding */ = {
+		30FFA2386D7DE95F88F27FB1 /* Capture */ = {
 			isa = PBXGroup;
 			children = (
-				A11000A1296A0001 /* PermissionSetupWizardView.swift */,
-				A11000A3296A0001 /* PermissionStatusBadge.swift */,
-			);
-			path = Onboarding;
-			sourceTree = "<group>";
-		};
-		AC000001296A0001 /* SmartGeneration */ = {
-			isa = PBXGroup;
-			children = (
-				AC000002296A0001 /* Types */,
-				AD200010296A0001 /* Analysis */,
-				AE200001296A0001 /* Planning */,
-				B2200001296A0001 /* Emission */,
-				D9100001296A0001 /* GeneratedTimeline.swift */,
-				D3100001296A0001 /* SmoothedMouseDataSource.swift */,
-			);
-			path = SmartGeneration;
-			sourceTree = "<group>";
-		};
-		AC000002296A0001 /* Types */ = {
-			isa = PBXGroup;
-			children = (
-				AB000001296A0001 /* UnifiedEvent.swift */,
-				AB000002296A0001 /* UserIntent.swift */,
-				AB000003296A0001 /* Scene.swift */,
-				AB000004296A0001 /* ShotPlan.swift */,
-				AB000006296A0001 /* TimedTransform.swift */,
-			);
-			path = Types;
-			sourceTree = "<group>";
-		};
-		AD200010296A0001 /* Analysis */ = {
-			isa = PBXGroup;
-			children = (
-				AD100010296A0001 /* EventTimeline.swift */,
-				AD100011296A0001 /* IntentClassifier.swift */,
-			);
-			path = Analysis;
-			sourceTree = "<group>";
-		};
-		AD200020296A0001 /* ScreenizeTests */ = {
-			isa = PBXGroup;
-			children = (
-				A1F20001296A0001 /* App */,
-				AD200021296A0001 /* Helpers */,
-				AD200022296A0001 /* Generators */,
-				C8200001296A0001 /* Models */,
-				B5200001296A0001 /* Timeline */,
-				D2300001296A0001 /* Project */,
-				D2300002296A0001 /* Render */,
-			);
-			path = ScreenizeTests;
-			sourceTree = "<group>";
-		};
-		A1F20001296A0001 /* App */ = {
-			isa = PBXGroup;
-			children = (
-				A1F10001296A0001 /* L10nTests.swift */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		AD200021296A0001 /* Helpers */ = {
-			isa = PBXGroup;
-			children = (
-				AD100021296A0001 /* MockMouseDataSource.swift */,
-			);
-			path = Helpers;
-			sourceTree = "<group>";
-		};
-		AD200022296A0001 /* Generators */ = {
-			isa = PBXGroup;
-			children = (
-				AD200023296A0001 /* SmartGeneration */,
-				E7200002296A0001 /* ContinuousCamera */,
-				A7200001296A0001 /* SegmentCamera */,
-			);
-			path = Generators;
-			sourceTree = "<group>";
-		};
-		AD200023296A0001 /* SmartGeneration */ = {
-			isa = PBXGroup;
-			children = (
-				AD200024296A0001 /* Analysis */,
-				AF200001296A0001 /* Planning */,
-				B3200001296A0001 /* Emission */,
-				D3100002296A0001 /* SmoothedMouseDataSourceTests.swift */,
-			);
-			path = SmartGeneration;
-			sourceTree = "<group>";
-		};
-		AD200024296A0001 /* Analysis */ = {
-			isa = PBXGroup;
-			children = (
-				AD100022296A0001 /* EventTimelineTests.swift */,
-				AD100023296A0001 /* IntentClassifierTests.swift */,
-			);
-			path = Analysis;
-			sourceTree = "<group>";
-		};
-		AE200001296A0001 /* Planning */ = {
-			isa = PBXGroup;
-			children = (
-				AE100002296A0001 /* ShotPlanner.swift */,
-			);
-			path = Planning;
-			sourceTree = "<group>";
-		};
-		AF200001296A0001 /* Planning */ = {
-			isa = PBXGroup;
-			children = (
-				AF100002296A0001 /* ShotPlannerTests.swift */,
-			);
-			path = Planning;
-			sourceTree = "<group>";
-		};
-		B2200001296A0001 /* Emission */ = {
-			isa = PBXGroup;
-			children = (
-				B2100002296A0001 /* CursorTrackEmitter.swift */,
-				B2100003296A0001 /* KeystrokeTrackEmitter.swift */,
-			);
-			path = Emission;
-			sourceTree = "<group>";
-		};
-		B3200001296A0001 /* Emission */ = {
-			isa = PBXGroup;
-			children = (
-				B3100002296A0001 /* CursorTrackEmitterTests.swift */,
-				B3100003296A0001 /* KeystrokeTrackEmitterTests.swift */,
-			);
-			path = Emission;
-			sourceTree = "<group>";
-		};
-		B5200001296A0001 /* Timeline */ = {
-			isa = PBXGroup;
-			children = (
-				B5100001296A0001 /* EasingCurveTests.swift */,
-			);
-			path = Timeline;
-			sourceTree = "<group>";
-		};
-		C8200001296A0001 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				C8100001296A0001 /* EventStreamAdapterTests.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		D2300001296A0001 /* Project */ = {
-			isa = PBXGroup;
-			children = (
-				FA100001296A0001 /* GeneralSettingsViewTests.swift */,
-				D2200002296A0001 /* GIFSettingsTests.swift */,
-				D2200005296A0001 /* GenerationSettingsViewTests.swift */,
-				D2200003296A0001 /* RenderSettingsGIFTests.swift */,
-			);
-			path = Project;
-			sourceTree = "<group>";
-		};
-		D2300002296A0001 /* Render */ = {
-			isa = PBXGroup;
-			children = (
-				D5200001296A0001 /* ClickScaleModifierTests.swift */,
-				D2200004296A0001 /* GIFEncoderTests.swift */,
-				E9100001296A0001 /* TransparentBackgroundFallbackTests.swift */,
-				EC100002296A0001 /* SpringSimulationCacheTests.swift */,
-			);
-			path = Render;
-			sourceTree = "<group>";
-		};
-		E5100000296A0001 /* DesignSystem */ = {
-			isa = PBXGroup;
-			children = (
-				E5000001296A0001 /* Spacing.swift */,
-				E5000002296A0001 /* Typography.swift */,
-				E5000003296A0001 /* DesignColors.swift */,
-				E5000004296A0001 /* CornerRadius.swift */,
-				E5000005296A0001 /* DesignOpacity.swift */,
-				E5000007296A0001 /* Accessibility.swift */,
-				E5000006296A0001 /* AnimationTokens.swift */,
-				E5100001296A0001 /* Components */,
-			);
-			path = DesignSystem;
-			sourceTree = "<group>";
-		};
-		E5100001296A0001 /* Components */ = {
-			isa = PBXGroup;
-			children = (
-				E5000010296A0001 /* ScreenizeButtonStyles.swift */,
-				E5000011296A0001 /* SectionHeader.swift */,
-				E5000012296A0001 /* SliderWithField.swift */,
-				E5000013296A0001 /* SheetHeader.swift */,
-				E5000014296A0001 /* DesignEmptyState.swift */,
-				E5000015296A0001 /* TimeCodeLabel.swift */,
-			);
-			path = Components;
-			sourceTree = "<group>";
-		};
-		E7200001296A0001 /* ContinuousCamera */ = {
-			isa = PBXGroup;
-			children = (
-				E7100001296A0001 /* ContinuousCameraTypes.swift */,
-				E7100002296A0001 /* WaypointGenerator.swift */,
-				E7100003296A0001 /* SpringDamperSimulator.swift */,
-				E7100004296A0001 /* StartupCameraPolicy.swift */,
-				E7100005296A0001 /* ContinuousCameraGenerator.swift */,
-				DA100001296A0001 /* MicroTracker.swift */,
-				A4100001296A0001 /* DeadZoneTarget.swift */,
-				A5100001296A0001 /* AdaptiveResponse.swift */,
-			);
-			path = ContinuousCamera;
-			sourceTree = "<group>";
-		};
-		E7200002296A0001 /* ContinuousCamera */ = {
-			isa = PBXGroup;
-			children = (
-				E7100011296A0001 /* WaypointGeneratorTests.swift */,
-				E7100012296A0001 /* SpringDamperSimulatorTests.swift */,
-				E7100014296A0001 /* ContinuousCameraGeneratorTests.swift */,
-				E7100015296A0001 /* StartupCameraPolicyTests.swift */,
-				DA100002296A0001 /* MicroTrackerTests.swift */,
-				A3100001296A0001 /* DeadZoneTargetTests.swift */,
-				A6100001296A0001 /* AdaptiveResponseTests.swift */,
-			);
-			path = ContinuousCamera;
-			sourceTree = "<group>";
-		};
-		A7200001296A0001 /* SegmentCamera */ = {
-			isa = PBXGroup;
-			children = (
-				A7100001296A0001 /* SegmentCameraGeneratorTests.swift */,
-				A9100001296A0001 /* SegmentPlannerTests.swift */,
-				A8100001296A0001 /* SegmentSpringSimulatorTests.swift */,
-			);
-			path = SegmentCamera;
-			sourceTree = "<group>";
-		};
-		F2000000296A0001 = {
-			isa = PBXGroup;
-			children = (
-				F2000001296A0001 /* Screenize */,
-				AD200020296A0001 /* ScreenizeTests */,
-				F2000002296A0001 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		F2000001296A0001 /* Screenize */ = {
-			isa = PBXGroup;
-			children = (
-				F1000081296A0001 /* ScreenizeApp.swift */,
-				F1000080296A0001 /* EditorEntryPoint.swift */,
-				F20000A0296A0001 /* App */,
-				F20000B0296A0001 /* Core */,
-				F20000E0296A0001 /* Models */,
-				F2000010296A0001 /* Project */,
-				F2000020296A0001 /* Timeline */,
-				F2000030296A0001 /* Render */,
-				F2000040296A0001 /* Views */,
-				F2000050296A0001 /* ViewModels */,
-				F2000060296A0001 /* Generators */,
-				F1000090296A0001 /* Assets.xcassets */,
-				A1F10003296A0001 /* Localizable.strings */,
-				F1000091296A0001 /* Screenize.entitlements */,
-				1A210DB0FB901E8551815099 /* Analysis */,
-				E5100000296A0001 /* DesignSystem */,
-			);
-			path = Screenize;
-			sourceTree = "<group>";
-		};
-		F2000002296A0001 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				F0A00000296A0001 /* Screenize.app */,
-				AD100020296A0001 /* ScreenizeTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		F2000010296A0001 /* Project */ = {
-			isa = PBXGroup;
-			children = (
-				F1000001296A0001 /* ScreenizeProject.swift */,
-				F1000002296A0001 /* MediaAsset.swift */,
-				F1000003296A0001 /* CaptureMeta.swift */,
-				F1000004296A0001 /* RenderSettings.swift */,
-				F1000007296A0001 /* RenderSettingsPreset.swift */,
-				F1000008296A0001 /* PresetManager.swift */,
-				DC000002296A0001 /* GenerationSettingsManager.swift */,
-				F1000005296A0001 /* ProjectManager.swift */,
-				F1000006296A0001 /* ProjectCreator.swift */,
-				F1000009296A0001 /* PackageManager.swift */,
-				F1A00004296A0001 /* InteropBlock.swift */,
-			);
-			path = Project;
-			sourceTree = "<group>";
-		};
-		F2000020296A0001 /* Timeline */ = {
-			isa = PBXGroup;
-			children = (
-				F1000010296A0001 /* EasingCurve.swift */,
-				F1000011296A0001 /* Keyframe.swift */,
-				F1000012296A0001 /* Track.swift */,
-				D5000002296A0001 /* Segments.swift */,
-				D6000002296A0001 /* LegacyTrack.swift */,
-				F1000013296A0001 /* Timeline.swift */,
-			);
-			path = Timeline;
-			sourceTree = "<group>";
-		};
-		F2000030296A0001 /* Render */ = {
-			isa = PBXGroup;
-			children = (
-				F1000020296A0001 /* EvaluatedState.swift */,
-				F1000022296A0001 /* FrameEvaluator.swift */,
-				FE1000A1296A0001 /* FrameEvaluator+Transform.swift */,
-				FE1000A2296A0001 /* FrameEvaluator+Cursor.swift */,
-				FE1000A3296A0001 /* FrameEvaluator+Keystroke.swift */,
-				FE1000A4296A0001 /* FrameEvaluator+ClickState.swift */,
-				F1000023296A0001 /* RenderContext.swift */,
-				F1000024296A0001 /* TransformApplicator.swift */,
-				F1000025296A0001 /* EffectCompositor.swift */,
-				C2100001296A0001 /* CursorImageProvider.swift */,
-				F7100001296A0001 /* CursorImageProvider+HandCursors.swift */,
-				F1000026296A0001 /* Renderer.swift */,
-				F1000027296A0001 /* PreviewCache.swift */,
-				F1000028296A0001 /* VideoFrameExtractor.swift */,
-				F1000029296A0001 /* PreviewEngine.swift */,
-				FE1000B1296A0001 /* PreviewEngine+Setup.swift */,
-				FE1000B2296A0001 /* PreviewEngine+Playback.swift */,
-				FE1000B3296A0001 /* PreviewEngine+Timeline.swift */,
-				F100002A296A0001 /* ExportProgress.swift */,
-				F100002B296A0001 /* ExportEngine.swift */,
-				D8000002296A0001 /* ExportEngine+Helpers.swift */,
-				FE1000C1296A0001 /* ExportEngine+VideoExport.swift */,
-				FE1000C2296A0001 /* ExportEngine+GIFExport.swift */,
-				D2200001296A0001 /* GIFEncoder.swift */,
-				D2000004296A0001 /* AudioMixer.swift */,
-				F100002C296A0001 /* MotionBlurSettings.swift */,
-				F100002D296A0001 /* BackgroundRenderer.swift */,
-				E9100002296A0001 /* TransparentBackgroundFallback.swift */,
-				F100002E296A0001 /* WindowTransformApplicator.swift */,
-				F100002F296A0001 /* WindowEffectApplicator.swift */,
-				F1000100296A0001 /* WindowModeRenderer.swift */,
-				F1000101296A0001 /* MouseDataConverter.swift */,
-				F1000102296A0001 /* RenderPipelineFactory.swift */,
-				F1000103296A0001 /* MousePositionInterpolator.swift */,
-				E3000001296A0001 /* SpringCursorSimulator.swift */,
-				E1000001296A0001 /* AudioPreviewPlayer.swift */,
-				C9100001296A0001 /* DisplayLinkDriver.swift */,
-				C9100002296A0001 /* SequentialFrameReader.swift */,
-				D4100001CFRFREAD /* CFRFrameReader.swift */,
-				C9100003296A0001 /* ScrubController.swift */,
-				C9100004296A0001 /* RenderCoordinator.swift */,
-				CA100001296A0001 /* PreviewTextureCache.swift */,
-				EC100001296A0001 /* SpringSimulationCache.swift */,
-			);
-			path = Render;
-			sourceTree = "<group>";
-		};
-		F2000040296A0001 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				F2000041296A0001 /* Timeline */,
-				F2000042296A0001 /* Inspector */,
-				F20000F0296A0001 /* Recording */,
-				A12000A0296A0001 /* Onboarding */,
-				DD200001296A0001 /* Settings */,
-				F1000050296A0001 /* PreviewView.swift */,
-				CA100002296A0001 /* MetalPreviewView.swift */,
-				F1000051296A0001 /* ExportView.swift */,
-				CB100001296A0001 /* ExportView+Settings.swift */,
-				F1000052296A0001 /* EditorMainView.swift */,
-				CC100001296A0001 /* GeneratorPanelView.swift */,
-				C7100001296A0001 /* ContentView.swift */,
-				C6100001296A0001 /* MainWelcomeView.swift */,
-				F1000053296A0001 /* KeyboardShortcutHelpView.swift */,
-				2A626F2F2F2A280000510712 /* CheckForUpdatesView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		DD200001296A0001 /* Settings */ = {
-			isa = PBXGroup;
-			children = (
-				F10000A8296A0001 /* GeneralSettingsView.swift */,
-				DE100001296A0001 /* GenerationSettingsView.swift */,
-				DF100001296A0001 /* GenerationSettingsWindowController.swift */,
-				DD100001296A0001 /* SettingControls.swift */,
-			);
-			path = Settings;
-			sourceTree = "<group>";
-		};
-		F2000041296A0001 /* Timeline */ = {
-			isa = PBXGroup;
-			children = (
-				F1000030296A0001 /* TimeRulerView.swift */,
-				F1000031296A0001 /* PlayheadView.swift */,
-				F1000034296A0001 /* TimelineView.swift */,
-				B1100010296A0001 /* TimelineView+MultiMove.swift */,
-				C5000002296A0001 /* TimelineView+Gestures.swift */,
-				D4000002296A0001 /* TimelineView+SegmentBlock.swift */,
-				F1000035296A0001 /* HorizontalScrollViewWithVerticalWheel.swift */,
-				F1000036296A0001 /* TrimHandleView.swift */,
-			);
-			path = Timeline;
-			sourceTree = "<group>";
-		};
-		F2000042296A0001 /* Inspector */ = {
-			isa = PBXGroup;
-			children = (
-				F1000044296A0001 /* InspectorView.swift */,
-				C0100001296A0001 /* InspectorView+CameraSection.swift */,
-				C1100001296A0001 /* InspectorView+SegmentBindings.swift */,
-				F1000045296A0001 /* SettingsInspector.swift */,
-				F1000046296A0001 /* PresetPickerView.swift */,
-			);
-			path = Inspector;
-			sourceTree = "<group>";
-		};
-		F2000050296A0001 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				F1000060296A0001 /* EditorViewModel.swift */,
-				A2000002296A0001 /* EditorViewModel+Clipboard.swift */,
-				C3000002296A0001 /* EditorViewModel+SmartGeneration.swift */,
-				C4000002296A0001 /* EditorViewModel+SegmentOperations.swift */,
-				F1000061296A0001 /* UndoStack.swift */,
-				A11000A0296A0001 /* PermissionWizardViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		F2000060296A0001 /* Generators */ = {
-			isa = PBXGroup;
-			children = (
-				DB000002296A0001 /* GenerationSettings.swift */,
-				F1000070296A0001 /* KeyframeGenerator.swift */,
-				AC000001296A0001 /* SmartGeneration */,
-				E7200001296A0001 /* ContinuousCamera */,
-				B4000003296A0001 /* SegmentCamera */,
-			);
-			path = Generators;
-			sourceTree = "<group>";
-		};
-		B4000003296A0001 /* SegmentCamera */ = {
-			isa = PBXGroup;
-			children = (
-				B4000004296A0001 /* SegmentCameraGenerator.swift */,
-				B4000002296A0001 /* SegmentPlanner.swift */,
-				A0000002296A0001 /* SegmentSpringSimulator.swift */,
-			);
-			path = SegmentCamera;
-			sourceTree = "<group>";
-		};
-		F20000A0296A0001 /* App */ = {
-			isa = PBXGroup;
-			children = (
-				F10000A0296A0001 /* AppState.swift */,
-				F10000A6296A0001 /* AppLanguageManager.swift */,
-				F10000A3296A0001 /* CaptureSettings.swift */,
-				F10000A4296A0001 /* NavigationState.swift */,
-				F10000A5296A0001 /* RecordingState.swift */,
-				F10000A2296A0001 /* Log.swift */,
-				A1F10002296A0001 /* L10n.swift */,
-				A1F10004296A0001 /* L10n+Display.swift */,
-				F10000A1296A0001 /* GlobalHotkeyManager.swift */,
-				2A626F2E2F2A280000510712 /* SparkleController.swift */,
-				D1100004296A0001 /* CaptureToolbarCoordinator.swift */,
-			);
-			path = App;
-			sourceTree = "<group>";
-		};
-		F20000B0296A0001 /* Core */ = {
-			isa = PBXGroup;
-			children = (
-				F10000AF296A0001 /* Coordinates.swift */,
-				FD1000B5296A0001 /* ColorSpaceConstants.swift */,
-				F20000B1296A0001 /* Capture */,
-				F20000D5296A0001 /* EventMonitoring */,
-				F20000C0296A0001 /* Recording */,
-				F20000D0296A0001 /* Tracking */,
-			);
-			path = Core;
-			sourceTree = "<group>";
-		};
-		F20000B1296A0001 /* Capture */ = {
-			isa = PBXGroup;
-			children = (
-				F10000B0296A0001 /* CaptureConfiguration.swift */,
-				F10000B1296A0001 /* PermissionsManager.swift */,
-				F10000B2296A0001 /* ScreenCaptureManager.swift */,
+				856B31D2617BBE64232D75D0 /* CaptureSession.swift */,
+				7B29F8D296925AA8C72FFCFF /* ControlGeometry.swift */,
+				A5D740AD12FEEFEDE0045318 /* Rehearsal.swift */,
+				476C1FE14567B55F0B12C08B /* Replay.swift */,
+				47212F160A35415035A45E4A /* Source.swift */,
+				3FFE31CBB6867A2FCCFB5FD0 /* StreamWriter.swift */,
 			);
 			path = Capture;
 			sourceTree = "<group>";
 		};
-		F20000C0296A0001 /* Recording */ = {
+		39500A34AEE9C97291ADBA50 /* Generators */ = {
 			isa = PBXGroup;
 			children = (
-				F20000C5296A0001 /* EventHandlers */,
-				F10000C0296A0001 /* MouseDataRecorder.swift */,
-				F10000C1296A0001 /* RecordingCoordinator.swift */,
-				F10000C2296A0001 /* RecordingSession.swift */,
-				F10000C3296A0001 /* VideoWriter.swift */,
-				F10000CF296A0001 /* CFRRecordingManager.swift */,
-				D3000002VFRRECMG /* VFRRecordingManager.swift */,
-				D2000002296A0001 /* MicrophoneRecorder.swift */,
-				D2000002SYSAUDIO /* SystemAudioWriter.swift */,
-				F1A00005296A0001 /* EventStreamWriter.swift */,
+				6306FBBBF6F5513E3DB2B576 /* SmartGeneration */,
+			);
+			path = Generators;
+			sourceTree = "<group>";
+		};
+		5DCE09432EA0933CED8B833D /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		5FDD3CB2849FDD503C05A7CA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6306FBBBF6F5513E3DB2B576 /* SmartGeneration */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = SmartGeneration;
+			sourceTree = "<group>";
+		};
+		6E8BB5BB3BDD5A1A0C2A7345 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				C57D2EA24B910C6833966304 /* Camera.swift */,
+				3B97677EF4785FA5F0172CE0 /* PointerTrack.swift */,
+				E677EDA2BEF9703440321AB0 /* Project.swift */,
+				9FC11D27E1B32C29D73E4A08 /* ProjectStore.swift */,
+				2924A6F0649C0B1F4AA23285 /* Scenario.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		78215382849A0A402BE3EDFE /* ScreenizeTests */ = {
+			isa = PBXGroup;
+			children = (
+				0C6B6617BB3A400525B8EA90 /* AgentTests.swift */,
+				ACC10AD70F19925570FBEBE8 /* CameraTests.swift */,
+				51B0BF0DE7FD73A2231C3DB3 /* StudioTests.swift */,
+				FC24A43A22E59AB0995E3CF7 /* Generators */,
+			);
+			path = ScreenizeTests;
+			sourceTree = "<group>";
+		};
+		9DB3ADE62683C5EBFCA0BC40 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F06D2EF8002BB037B07C96F4 /* Recording */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A5A681E101BA838E049D0E54 = {
+			isa = PBXGroup;
+			children = (
+				BEE534B5C114470892FC6EA4 /* Screenize */,
+				78215382849A0A402BE3EDFE /* ScreenizeTests */,
+				BB8DFFFDA5DD23F2325D0B3B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AEC95A79D49F57F1C1DC5E04 /* Automation */ = {
+			isa = PBXGroup;
+			children = (
+				04A63B8002DA0EC07167E518 /* CommandService.swift */,
+				155B6DFBAA9E3A7A1633D645 /* Stdio.swift */,
+				97C8521D590C5218CE8FA1DF /* Tools.swift */,
+			);
+			path = Automation;
+			sourceTree = "<group>";
+		};
+		BB8DFFFDA5DD23F2325D0B3B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C3A8037EBB792152FCCA7FD9 /* Screenize.app */,
+				8056AE7EC5291E91EB97B22B /* ScreenizeTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BEE534B5C114470892FC6EA4 /* Screenize */ = {
+			isa = PBXGroup;
+			children = (
+				7E8E5D970996D31D897DD74F /* Assets.xcassets */,
+				F2E0001559EFF56E5A747AA9 /* ScreenizeApp.swift */,
+				AEC95A79D49F57F1C1DC5E04 /* Automation */,
+				30FFA2386D7DE95F88F27FB1 /* Capture */,
+				9DB3ADE62683C5EBFCA0BC40 /* Core */,
+				5DCE09432EA0933CED8B833D /* DesignSystem */,
+				6E8BB5BB3BDD5A1A0C2A7345 /* Domain */,
+				39500A34AEE9C97291ADBA50 /* Generators */,
+				CCEC2D8240767EC28D71E8B6 /* Media */,
+				0439730925C3D7D65329849D /* Studio */,
+				5FDD3CB2849FDD503C05A7CA /* Views */,
+			);
+			path = Screenize;
+			sourceTree = "<group>";
+		};
+		CCEC2D8240767EC28D71E8B6 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				AEE86250CEC36C5D89EDC3A4 /* Compositor.swift */,
+				27F18E06DA59C250B2F27ADD /* Import.swift */,
+				C1E55350425CE10A585FA68E /* Movie.swift */,
+				681B4D08773FFF288049A38D /* PointerOverlay.swift */,
+				6096815DD1AB4962E905D36A /* SoftwareRender.swift */,
+			);
+			path = Media;
+			sourceTree = "<group>";
+		};
+		E1955CE2243EA2062BF5467A /* SmartGeneration */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = SmartGeneration;
+			sourceTree = "<group>";
+		};
+		F06D2EF8002BB037B07C96F4 /* Recording */ = {
+			isa = PBXGroup;
+			children = (
 			);
 			path = Recording;
 			sourceTree = "<group>";
 		};
-		F20000C5296A0001 /* EventHandlers */ = {
+		FC24A43A22E59AB0995E3CF7 /* Generators */ = {
 			isa = PBXGroup;
 			children = (
-				F1000105296A0001 /* ClickEventHandler.swift */,
-				F1000106296A0001 /* ScrollEventHandler.swift */,
-				F1000107296A0001 /* KeyboardEventHandler.swift */,
-				F1000108296A0001 /* DragEventHandler.swift */,
+				E1955CE2243EA2062BF5467A /* SmartGeneration */,
 			);
-			path = EventHandlers;
-			sourceTree = "<group>";
-		};
-		F20000D0296A0001 /* Tracking */ = {
-			isa = PBXGroup;
-			children = (
-				F10000D0296A0001 /* AccessibilityInspector.swift */,
-				F10000D1296A0001 /* ClickDetector.swift */,
-				F10000D2296A0001 /* MouseTracker.swift */,
-			);
-			path = Tracking;
-			sourceTree = "<group>";
-		};
-		F20000D5296A0001 /* EventMonitoring */ = {
-			isa = PBXGroup;
-			children = (
-				F1000104296A0001 /* EventMonitorManager.swift */,
-			);
-			path = EventMonitoring;
-			sourceTree = "<group>";
-		};
-		F20000E0296A0001 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				F10000E0296A0001 /* BackgroundStyle.swift */,
-				F10000E1296A0001 /* CaptureTarget.swift */,
-				F10000E2296A0001 /* MouseEvent.swift */,
-				F10000E4296A0001 /* ClickType.swift */,
-				F1A00001296A0001 /* EventStream.swift */,
-				F1A00002296A0001 /* RecordingMetadata.swift */,
-				F1A00003296A0001 /* EventStreamAdapter.swift */,
-				D1100001296A0001 /* CaptureMode.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		F20000F0296A0001 /* Recording */ = {
-			isa = PBXGroup;
-			children = (
-				F10000F3296A0001 /* CountdownPanel.swift */,
-				D1100002296A0001 /* CaptureToolbarPanel.swift */,
-				D1100003296A0001 /* CaptureOverlayController.swift */,
-			);
-			path = Recording;
+			path = Generators;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AD300020296A0001 /* ScreenizeTests */ = {
+		93029361F210650B842A39FD /* ScreenizeTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AD600020296A0001 /* Build configuration list for PBXNativeTarget "ScreenizeTests" */;
+			buildConfigurationList = 374117A9310B8F4A2303361E /* Build configuration list for PBXNativeTarget "ScreenizeTests" */;
 			buildPhases = (
-				AD400020296A0001 /* Sources */,
-				AD400021296A0001 /* Frameworks */,
+				AA71D9AB2A4BA817C4EFC0EF /* Sources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				AD700020296A0001 /* PBXTargetDependency */,
 			);
 			name = ScreenizeTests;
+			packageProductDependencies = (
+			);
 			productName = ScreenizeTests;
-			productReference = AD100020296A0001 /* ScreenizeTests.xctest */;
+			productReference = 8056AE7EC5291E91EB97B22B /* ScreenizeTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		F0C00000296A0001 /* Screenize */ = {
+		B0174BEA41D777482B58DDF4 /* Screenize */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F0D00000296A0001 /* Build configuration list for PBXNativeTarget "Screenize" */;
+			buildConfigurationList = 486D7E318E11FFF891444D20 /* Build configuration list for PBXNativeTarget "Screenize" */;
 			buildPhases = (
-				F0E00000296A0001 /* Sources */,
-				F0B00000296A0001 /* Frameworks */,
-				F0F00000296A0001 /* Resources */,
+				D755E154E31EE090BA439FC5 /* Sources */,
+				1152E6D4148F8399F70CC937 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -1091,349 +293,127 @@
 			);
 			name = Screenize;
 			packageProductDependencies = (
-				2A626F2B2F2A24C100510712 /* Sparkle */,
 			);
 			productName = Screenize;
-			productReference = F0A00000296A0001 /* Screenize.app */;
+			productReference = C3A8037EBB792152FCCA7FD9 /* Screenize.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		F3000000296A0001 /* Project object */ = {
+		1D60422A3FE290ACDDFFCD53 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					AD300020296A0001 = {
-						CreatedOnToolsVersion = 15.0;
-						TestTargetID = F0C00000296A0001;
-					};
-					F0C00000296A0001 = {
-						CreatedOnToolsVersion = 15.0;
-					};
 				};
 			};
-			buildConfigurationList = F3000001296A0001 /* Build configuration list for PBXProject "Screenize" */;
-			compatibilityVersion = "Xcode 14.0";
+			buildConfigurationList = BB033556AF7A9ECF9A80495C /* Build configuration list for PBXProject "Screenize" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
-				fr,
-				de,
-				zh-Hans,
-				ko,
-				ja,
 				Base,
+				en,
 			);
-			mainGroup = F2000000296A0001;
-			packageReferences = (
-				2A626F2A2F2A24C100510712 /* XCRemoteSwiftPackageReference "Sparkle" */,
-				2A626F302F2A276F00510712 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */,
-			);
-			productRefGroup = F2000002296A0001 /* Products */;
+			mainGroup = A5A681E101BA838E049D0E54;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BB8DFFFDA5DD23F2325D0B3B /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				F0C00000296A0001 /* Screenize */,
-				AD300020296A0001 /* ScreenizeTests */,
+				B0174BEA41D777482B58DDF4 /* Screenize */,
+				93029361F210650B842A39FD /* ScreenizeTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		F0F00000296A0001 /* Resources */ = {
+		1152E6D4148F8399F70CC937 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F00003296A0001 /* Localizable.strings in Resources */,
-				F0000090296A0001 /* Assets.xcassets in Resources */,
+				0585ECC19B65B1B7E5394450 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		AD400020296A0001 /* Sources */ = {
+		AA71D9AB2A4BA817C4EFC0EF /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F00001296A0001 /* L10nTests.swift in Sources */,
-				AD000021296A0001 /* MockMouseDataSource.swift in Sources */,
-				AD000022296A0001 /* EventTimelineTests.swift in Sources */,
-				AD000023296A0001 /* IntentClassifierTests.swift in Sources */,
-				C8000001296A0001 /* EventStreamAdapterTests.swift in Sources */,
-				AF000002296A0001 /* ShotPlannerTests.swift in Sources */,
-				B3000002296A0001 /* CursorTrackEmitterTests.swift in Sources */,
-				B3000003296A0001 /* KeystrokeTrackEmitterTests.swift in Sources */,
-				B5000001296A0001 /* EasingCurveTests.swift in Sources */,
-				D2100002296A0001 /* GIFSettingsTests.swift in Sources */,
-				FA000001296A0001 /* GeneralSettingsViewTests.swift in Sources */,
-				D2100005296A0001 /* GenerationSettingsViewTests.swift in Sources */,
-				D2100003296A0001 /* RenderSettingsGIFTests.swift in Sources */,
-				D2100004296A0001 /* GIFEncoderTests.swift in Sources */,
-				D5100001296A0001 /* ClickScaleModifierTests.swift in Sources */,
-				E9000001296A0001 /* TransparentBackgroundFallbackTests.swift in Sources */,
-				D3000002296A0001 /* SmoothedMouseDataSourceTests.swift in Sources */,
-				E7000011296A0001 /* WaypointGeneratorTests.swift in Sources */,
-				E7000012296A0001 /* SpringDamperSimulatorTests.swift in Sources */,
-				E7000014296A0001 /* ContinuousCameraGeneratorTests.swift in Sources */,
-				E7000015296A0001 /* StartupCameraPolicyTests.swift in Sources */,
-				DA000002296A0001 /* MicroTrackerTests.swift in Sources */,
-				A3000001296A0001 /* DeadZoneTargetTests.swift in Sources */,
-				A6000001296A0001 /* AdaptiveResponseTests.swift in Sources */,
-				A7000001296A0001 /* SegmentCameraGeneratorTests.swift in Sources */,
-				A8000001296A0001 /* SegmentSpringSimulatorTests.swift in Sources */,
-				A9000001296A0001 /* SegmentPlannerTests.swift in Sources */,
-				EC000002296A0001 /* SpringSimulationCacheTests.swift in Sources */,
+				AE9A7653FAAE78A531CB7010 /* AgentTests.swift in Sources */,
+				68489F127ED3F96A16DF7C07 /* Camera.swift in Sources */,
+				2677277E6280B06DBF8A3E74 /* CameraTests.swift in Sources */,
+				D1080812F694729A5ACF6A03 /* CaptureSession.swift in Sources */,
+				C7518E23E5F178F9ED509D26 /* CommandService.swift in Sources */,
+				9183F43BA512F1820063327D /* Compositor.swift in Sources */,
+				96D351A1C74B86CF54F9C4D0 /* ControlGeometry.swift in Sources */,
+				94DFF40431925E9C03521A13 /* Import.swift in Sources */,
+				A78191AE0249427CF1C48DAF /* Movie.swift in Sources */,
+				FF163AEC6FECC3D315152DB6 /* PointerOverlay.swift in Sources */,
+				AB4601B147079F7C5AAAFDC4 /* PointerTrack.swift in Sources */,
+				F7E26B7213CD15120D8A7889 /* Project.swift in Sources */,
+				A99008263BA7F8F7B07F040C /* ProjectStore.swift in Sources */,
+				C7D754E997A5AE203AE01FAE /* Rehearsal.swift in Sources */,
+				38202EAF9AE4420525C381E3 /* Replay.swift in Sources */,
+				87C68C26DD8AFDCF6BB601DA /* Scenario.swift in Sources */,
+				83BCB83FBC7124478B69E585 /* SoftwareRender.swift in Sources */,
+				7F4ED9A74E3CCFE5FE52E8F2 /* Source.swift in Sources */,
+				EBCA4882A40A5A475A772183 /* Stdio.swift in Sources */,
+				682F42A706E040678C50CC9D /* StreamWriter.swift in Sources */,
+				5C7F893EB467FCB97FC89EA1 /* StudioTests.swift in Sources */,
+				99859850943B9B4472B0BDC5 /* Tools.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F0E00000296A0001 /* Sources */ = {
+		D755E154E31EE090BA439FC5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DB000001296A0001 /* GenerationSettings.swift in Sources */,
-				A2000001296A0001 /* EditorViewModel+Clipboard.swift in Sources */,
-				C3000001296A0001 /* EditorViewModel+SmartGeneration.swift in Sources */,
-				C4000001296A0001 /* EditorViewModel+SegmentOperations.swift in Sources */,
-				C5000001296A0001 /* TimelineView+Gestures.swift in Sources */,
-				D4000001296A0001 /* TimelineView+SegmentBlock.swift in Sources */,
-				E6000001296A0001 /* Spacing.swift in Sources */,
-				E6000002296A0001 /* Typography.swift in Sources */,
-				E6000003296A0001 /* DesignColors.swift in Sources */,
-				E6000004296A0001 /* CornerRadius.swift in Sources */,
-				E6000005296A0001 /* DesignOpacity.swift in Sources */,
-				E6000006296A0001 /* AnimationTokens.swift in Sources */,
-				E6000007296A0001 /* Accessibility.swift in Sources */,
-				E6000010296A0001 /* ScreenizeButtonStyles.swift in Sources */,
-				E6000011296A0001 /* SectionHeader.swift in Sources */,
-				E6000012296A0001 /* SliderWithField.swift in Sources */,
-				E6000013296A0001 /* SheetHeader.swift in Sources */,
-				E6000014296A0001 /* DesignEmptyState.swift in Sources */,
-				E6000015296A0001 /* TimeCodeLabel.swift in Sources */,
-				F0000081296A0001 /* ScreenizeApp.swift in Sources */,
-				F0000080296A0001 /* EditorEntryPoint.swift in Sources */,
-				F0000001296A0001 /* ScreenizeProject.swift in Sources */,
-				F0000002296A0001 /* MediaAsset.swift in Sources */,
-				F0000003296A0001 /* CaptureMeta.swift in Sources */,
-				F0000004296A0001 /* RenderSettings.swift in Sources */,
-				F0000005296A0001 /* ProjectManager.swift in Sources */,
-				F0000006296A0001 /* ProjectCreator.swift in Sources */,
-				F0000007296A0001 /* RenderSettingsPreset.swift in Sources */,
-				F0000008296A0001 /* PresetManager.swift in Sources */,
-				DC000001296A0001 /* GenerationSettingsManager.swift in Sources */,
-				F0000009296A0001 /* PackageManager.swift in Sources */,
-				F0000010296A0001 /* EasingCurve.swift in Sources */,
-				F0000011296A0001 /* Keyframe.swift in Sources */,
-				F0000012296A0001 /* Track.swift in Sources */,
-				D5000001296A0001 /* Segments.swift in Sources */,
-				D6000001296A0001 /* LegacyTrack.swift in Sources */,
-				F0000013296A0001 /* Timeline.swift in Sources */,
-				F0000020296A0001 /* EvaluatedState.swift in Sources */,
-				F0000022296A0001 /* FrameEvaluator.swift in Sources */,
-				FE0000A1296A0001 /* FrameEvaluator+Transform.swift in Sources */,
-				FE0000A2296A0001 /* FrameEvaluator+Cursor.swift in Sources */,
-				FE0000A3296A0001 /* FrameEvaluator+Keystroke.swift in Sources */,
-				FE0000A4296A0001 /* FrameEvaluator+ClickState.swift in Sources */,
-				F0000023296A0001 /* RenderContext.swift in Sources */,
-				F0000024296A0001 /* TransformApplicator.swift in Sources */,
-				F0000025296A0001 /* EffectCompositor.swift in Sources */,
-				C2000001296A0001 /* CursorImageProvider.swift in Sources */,
-				F7000001296A0001 /* CursorImageProvider+HandCursors.swift in Sources */,
-				F0000026296A0001 /* Renderer.swift in Sources */,
-				F0000027296A0001 /* PreviewCache.swift in Sources */,
-				F0000028296A0001 /* VideoFrameExtractor.swift in Sources */,
-				F0000029296A0001 /* PreviewEngine.swift in Sources */,
-				FE0000B1296A0001 /* PreviewEngine+Setup.swift in Sources */,
-				FE0000B2296A0001 /* PreviewEngine+Playback.swift in Sources */,
-				FE0000B3296A0001 /* PreviewEngine+Timeline.swift in Sources */,
-				F000002A296A0001 /* ExportProgress.swift in Sources */,
-				F000002B296A0001 /* ExportEngine.swift in Sources */,
-				D8000001296A0001 /* ExportEngine+Helpers.swift in Sources */,
-				FE0000C1296A0001 /* ExportEngine+VideoExport.swift in Sources */,
-				FE0000C2296A0001 /* ExportEngine+GIFExport.swift in Sources */,
-				D2100001296A0001 /* GIFEncoder.swift in Sources */,
-				F000002C296A0001 /* MotionBlurSettings.swift in Sources */,
-				F000002D296A0001 /* BackgroundRenderer.swift in Sources */,
-				E9000002296A0001 /* TransparentBackgroundFallback.swift in Sources */,
-				F000002E296A0001 /* WindowTransformApplicator.swift in Sources */,
-				F000002F296A0001 /* WindowEffectApplicator.swift in Sources */,
-				F0000100296A0001 /* WindowModeRenderer.swift in Sources */,
-				F0000101296A0001 /* MouseDataConverter.swift in Sources */,
-				F0000102296A0001 /* RenderPipelineFactory.swift in Sources */,
-				F0000103296A0001 /* MousePositionInterpolator.swift in Sources */,
-				E2000001296A0001 /* SpringCursorSimulator.swift in Sources */,
-				E0000001296A0001 /* AudioPreviewPlayer.swift in Sources */,
-				C9000001296A0001 /* DisplayLinkDriver.swift in Sources */,
-				C9000002296A0001 /* SequentialFrameReader.swift in Sources */,
-				D4000001CFRFREAD /* CFRFrameReader.swift in Sources */,
-				C9000003296A0001 /* ScrubController.swift in Sources */,
-				C9000004296A0001 /* RenderCoordinator.swift in Sources */,
-				CA000001296A0001 /* PreviewTextureCache.swift in Sources */,
-				EC000001296A0001 /* SpringSimulationCache.swift in Sources */,
-				CA000002296A0001 /* MetalPreviewView.swift in Sources */,
-				F0000030296A0001 /* TimeRulerView.swift in Sources */,
-				F0000031296A0001 /* PlayheadView.swift in Sources */,
-				F0000034296A0001 /* TimelineView.swift in Sources */,
-				B1000010296A0001 /* TimelineView+MultiMove.swift in Sources */,
-				F0000035296A0001 /* HorizontalScrollViewWithVerticalWheel.swift in Sources */,
-				F0000036296A0001 /* TrimHandleView.swift in Sources */,
-				F0000044296A0001 /* InspectorView.swift in Sources */,
-				C0000001296A0001 /* InspectorView+CameraSection.swift in Sources */,
-				C1000001296A0001 /* InspectorView+SegmentBindings.swift in Sources */,
-				F0000045296A0001 /* SettingsInspector.swift in Sources */,
-				F0000046296A0001 /* PresetPickerView.swift in Sources */,
-				DD000001296A0001 /* SettingControls.swift in Sources */,
-				DE000001296A0001 /* GenerationSettingsView.swift in Sources */,
-				F00000A8296A0001 /* GeneralSettingsView.swift in Sources */,
-				DF000001296A0001 /* GenerationSettingsWindowController.swift in Sources */,
-				F0000050296A0001 /* PreviewView.swift in Sources */,
-				F0000051296A0001 /* ExportView.swift in Sources */,
-				CB000001296A0001 /* ExportView+Settings.swift in Sources */,
-				F0000052296A0001 /* EditorMainView.swift in Sources */,
-				CC000001296A0001 /* GeneratorPanelView.swift in Sources */,
-				C7000001296A0001 /* ContentView.swift in Sources */,
-				C6000001296A0001 /* MainWelcomeView.swift in Sources */,
-				F0000053296A0001 /* KeyboardShortcutHelpView.swift in Sources */,
-				F0000060296A0001 /* EditorViewModel.swift in Sources */,
-				F0000061296A0001 /* UndoStack.swift in Sources */,
-				F0000070296A0001 /* KeyframeGenerator.swift in Sources */,
-				AA000001296A0001 /* UnifiedEvent.swift in Sources */,
-				AA000002296A0001 /* UserIntent.swift in Sources */,
-				AA000003296A0001 /* Scene.swift in Sources */,
-				AA000004296A0001 /* ShotPlan.swift in Sources */,
-				AA000006296A0001 /* TimedTransform.swift in Sources */,
-				D9000001296A0001 /* GeneratedTimeline.swift in Sources */,
-				D3000001296A0001 /* SmoothedMouseDataSource.swift in Sources */,
-				F00000A0296A0001 /* AppState.swift in Sources */,
-				F00000A6296A0001 /* AppLanguageManager.swift in Sources */,
-				A1F00002296A0001 /* L10n.swift in Sources */,
-				A1F00004296A0001 /* L10n+Display.swift in Sources */,
-				F00000A2296A0001 /* Log.swift in Sources */,
-				F00000A3296A0001 /* CaptureSettings.swift in Sources */,
-				F00000A4296A0001 /* NavigationState.swift in Sources */,
-				F00000A5296A0001 /* RecordingState.swift in Sources */,
-				F00000A1296A0001 /* GlobalHotkeyManager.swift in Sources */,
-				2A626F302F2A280000510712 /* SparkleController.swift in Sources */,
-				2A626F312F2A280000510712 /* CheckForUpdatesView.swift in Sources */,
-				F00000F3296A0001 /* CountdownPanel.swift in Sources */,
-				D1000001296A0001 /* CaptureMode.swift in Sources */,
-				D1000002296A0001 /* CaptureToolbarPanel.swift in Sources */,
-				D1000003296A0001 /* CaptureOverlayController.swift in Sources */,
-				D1000004296A0001 /* CaptureToolbarCoordinator.swift in Sources */,
-				F00000AF296A0001 /* Coordinates.swift in Sources */,
-				FD0000B5296A0001 /* ColorSpaceConstants.swift in Sources */,
-				F00000B0296A0001 /* CaptureConfiguration.swift in Sources */,
-				F00000B1296A0001 /* PermissionsManager.swift in Sources */,
-				F00000B2296A0001 /* ScreenCaptureManager.swift in Sources */,
-				F00000C0296A0001 /* MouseDataRecorder.swift in Sources */,
-				F00000C1296A0001 /* RecordingCoordinator.swift in Sources */,
-				F00000C2296A0001 /* RecordingSession.swift in Sources */,
-				D2000001296A0001 /* MicrophoneRecorder.swift in Sources */,
-				D2000003296A0001 /* AudioMixer.swift in Sources */,
-				D2000001SYSAUDIO /* SystemAudioWriter.swift in Sources */,
-				F00000CF296A0001 /* CFRRecordingManager.swift in Sources */,
-				D3000001VFRRECMG /* VFRRecordingManager.swift in Sources */,
-				F00000C3296A0001 /* VideoWriter.swift in Sources */,
-				F00000D0296A0001 /* AccessibilityInspector.swift in Sources */,
-				F00000D1296A0001 /* ClickDetector.swift in Sources */,
-				F00000D2296A0001 /* MouseTracker.swift in Sources */,
-				F0000104296A0001 /* EventMonitorManager.swift in Sources */,
-				F0000105296A0001 /* ClickEventHandler.swift in Sources */,
-				F0000106296A0001 /* ScrollEventHandler.swift in Sources */,
-				F0000107296A0001 /* KeyboardEventHandler.swift in Sources */,
-				F0000108296A0001 /* DragEventHandler.swift in Sources */,
-				F00000E0296A0001 /* BackgroundStyle.swift in Sources */,
-				F00000E1296A0001 /* CaptureTarget.swift in Sources */,
-				F00000E2296A0001 /* MouseEvent.swift in Sources */,
-				F00000E4296A0001 /* ClickType.swift in Sources */,
-				98E0A84D3D3B09D78BC641AD /* VideoFrameAnalyzer.swift in Sources */,
-				A10000A0296A0001 /* PermissionWizardViewModel.swift in Sources */,
-				A10000A1296A0001 /* PermissionSetupWizardView.swift in Sources */,
-				A10000A3296A0001 /* PermissionStatusBadge.swift in Sources */,
-				F0A00001296A0001 /* EventStream.swift in Sources */,
-				F0A00002296A0001 /* RecordingMetadata.swift in Sources */,
-				F0A00003296A0001 /* EventStreamAdapter.swift in Sources */,
-				F0A00004296A0001 /* InteropBlock.swift in Sources */,
-				F0A00005296A0001 /* EventStreamWriter.swift in Sources */,
-				AD000010296A0001 /* EventTimeline.swift in Sources */,
-				AD000011296A0001 /* IntentClassifier.swift in Sources */,
-				AE000002296A0001 /* ShotPlanner.swift in Sources */,
-				B2000002296A0001 /* CursorTrackEmitter.swift in Sources */,
-				B2000003296A0001 /* KeystrokeTrackEmitter.swift in Sources */,
-				E7000001296A0001 /* ContinuousCameraTypes.swift in Sources */,
-				E7000002296A0001 /* WaypointGenerator.swift in Sources */,
-				E7000003296A0001 /* SpringDamperSimulator.swift in Sources */,
-				E7000004296A0001 /* StartupCameraPolicy.swift in Sources */,
-				E7000005296A0001 /* ContinuousCameraGenerator.swift in Sources */,
-				B4000001296A0001 /* SegmentPlanner.swift in Sources */,
-				B4000005296A0001 /* SegmentCameraGenerator.swift in Sources */,
-				A0000001296A0001 /* SegmentSpringSimulator.swift in Sources */,
-				DA000001296A0001 /* MicroTracker.swift in Sources */,
-				A4000001296A0001 /* DeadZoneTarget.swift in Sources */,
-				A5000001296A0001 /* AdaptiveResponse.swift in Sources */,
+				FFA30607A3F6BB5E3BA727E6 /* Camera.swift in Sources */,
+				A399A6EC0A827B1280CADF70 /* CaptureSession.swift in Sources */,
+				EFD324270800F70B550BB774 /* CaptureSheet.swift in Sources */,
+				64D853986A50FA5F88D82C6B /* CommandService.swift in Sources */,
+				97DF2BAEFE3D78A7D2589D3F /* Compositor.swift in Sources */,
+				0A06672C107CE43DB21267A2 /* ControlGeometry.swift in Sources */,
+				65893006CFBA893030100E00 /* Import.swift in Sources */,
+				38E1163B6E3A2FAD8DC26FCD /* InspectorPanel.swift in Sources */,
+				16C06B9DB2EE0C2638D3E84A /* Movie.swift in Sources */,
+				07CD13EB30EC11EBFFFE505A /* PointerOverlay.swift in Sources */,
+				628F82ED3D843E32452A988A /* PointerTrack.swift in Sources */,
+				214FD02F1C92F6534C144507 /* Project.swift in Sources */,
+				A89BC080CB1673EC30B5940F /* ProjectStore.swift in Sources */,
+				4A3B60D4101EA095FF51BCEA /* Rehearsal.swift in Sources */,
+				958AEE238EC47223B5B651FE /* Replay.swift in Sources */,
+				A39724A3B6E8D4006E4B83B8 /* Scenario.swift in Sources */,
+				EB0F7440355C13A8D7B37F2E /* ScreenizeApp.swift in Sources */,
+				05DA25F9D41E3CF3544D9F1B /* ScriptPanel.swift in Sources */,
+				A4FD1D0CBF68DC4E54E6EFA0 /* SoftwareRender.swift in Sources */,
+				19CF8294EBF362B23C4A0E04 /* Source.swift in Sources */,
+				80E970CB6C92513804F58F36 /* Stdio.swift in Sources */,
+				05EC5688DE1417063F4E4AA2 /* StreamWriter.swift in Sources */,
+				D44A5CB43D64CDF3741C249C /* StudioModel.swift in Sources */,
+				59D2272B61A6D567D18718C5 /* StudioView.swift in Sources */,
+				A7C02A50E6375FF844EB4E67 /* TimelineStrip.swift in Sources */,
+				0BFFF72795481442034EB33A /* Tools.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		AD700020296A0001 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = F0C00000296A0001 /* Screenize */;
-			targetProxy = AD800020296A0001 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
-		AD500020296A0001 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = PDRAQZHYD3;
-				GENERATE_INFOPLIST_FILE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.ScreenizeTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Screenize.app/Contents/MacOS/Screenize";
-			};
-			name = Debug;
-		};
-		AD500021296A0001 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = PDRAQZHYD3;
-				GENERATE_INFOPLIST_FILE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.ScreenizeTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Screenize.app/Contents/MacOS/Screenize";
-			};
-			name = Release;
-		};
-		F4000000296A0001 /* Debug */ = {
+		210BB2DC184BC61F99E3834B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -1459,18 +439,83 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		23C0CF21E61160AECEEB908C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
 					"$(inherited)",
+					"DEBUG=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -1478,190 +523,117 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		F4000001296A0001 /* Release */ = {
+		2C0336C71D92D11D07C51775 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.ScreenizeTests;
 				SDKROOT = macosx;
-				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
 		};
-		F4000002296A0001 /* Debug */ = {
+		91F449B82CA4C590B017356C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = Screenize/Screenize.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
+				BUNDLE_LOADER = "$(TEST_HOST)";
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = PDRAQZHYD3;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = Screenize/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
 				);
-				MARKETING_VERSION = 2.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.Screenize;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.ScreenizeTests;
+				SDKROOT = macosx;
 			};
 			name = Debug;
 		};
-		F4000003296A0001 /* Release */ = {
+		93E857AC6FEB4BB4DF6A31AA /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = Screenize/Screenize.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = PDRAQZHYD3;
-				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Screenize/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.Screenize;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9B6382EC4B54CAAE532BFE2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Screenize/Screenize.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Screenize/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenize.Screenize;
+				SDKROOT = macosx;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AD600020296A0001 /* Build configuration list for PBXNativeTarget "ScreenizeTests" */ = {
+		374117A9310B8F4A2303361E /* Build configuration list for PBXNativeTarget "ScreenizeTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AD500020296A0001 /* Debug */,
-				AD500021296A0001 /* Release */,
+				91F449B82CA4C590B017356C /* Debug */,
+				2C0336C71D92D11D07C51775 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		F0D00000296A0001 /* Build configuration list for PBXNativeTarget "Screenize" */ = {
+		486D7E318E11FFF891444D20 /* Build configuration list for PBXNativeTarget "Screenize" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F4000002296A0001 /* Debug */,
-				F4000003296A0001 /* Release */,
+				93E857AC6FEB4BB4DF6A31AA /* Debug */,
+				9B6382EC4B54CAAE532BFE2F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		F3000001296A0001 /* Build configuration list for PBXProject "Screenize" */ = {
+		BB033556AF7A9ECF9A80495C /* Build configuration list for PBXProject "Screenize" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F4000000296A0001 /* Debug */,
-				F4000001296A0001 /* Release */,
+				23C0CF21E61160AECEEB908C /* Debug */,
+				210BB2DC184BC61F99E3834B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		2A626F2A2F2A24C100510712 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/sparkle-project/Sparkle";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 2.8.1;
-			};
-		};
-		2A626F302F2A276F00510712 /* XCRemoteSwiftPackageReference "SwiftLintPlugins" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/SimplyDanny/SwiftLintPlugins";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.63.2;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		2A626F2B2F2A24C100510712 /* Sparkle */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 2A626F2A2F2A24C100510712 /* XCRemoteSwiftPackageReference "Sparkle" */;
-			productName = Sparkle;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = F3000000296A0001 /* Project object */;
+	rootObject = 1D60422A3FE290ACDDFFCD53 /* Project object */;
 }

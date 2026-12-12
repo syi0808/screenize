@@ -34,33 +34,25 @@
 	<key>CFBundlePackageType</key>
 	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
 	<key>CFBundleShortVersionString</key>
-	<string>0.4.3</string>
+	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
-	<string>10</string>
+	<string>11</string>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.video</string>
 	<key>LSMinimumSystemVersion</key>
 	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
 	<key>NSAccessibilityUsageDescription</key>
-	<string>Accessibility permission is required for the dynamic zoom targeting clicked UI elements.</string>
+	<string>Read control bounds for automatic framing and replay reviewed actions in the selected window.</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>Copyright © 2024. All rights reserved.</string>
+	<string>Copyright © Screenize contributors</string>
 	<key>NSInputMonitoringUsageDescription</key>
-	<string>Input monitoring permission is required to capture keyboard and mouse activity.</string>
+	<string>Mark clicks and typing intervals during a rehearsal. Typed characters are not recorded.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Microphone access is required to capture audio.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 	<key>NSScreenCaptureUsageDescription</key>
 	<string>Screen recording permission is required to capture the display.</string>
-	<key>SUEnableAutomaticChecks</key>
-	<true/>
-	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/syi0808/screenize/main/appcast.xml</string>
-	<key>SUPublicEDKey</key>
-	<string>+m48BC+cCn0r5li84VptfGL4kBi1ZqqlRj6zNy2yiT8=</string>
-	<key>SUScheduledCheckInterval</key>
-	<integer>86400</integer>
 	<key>UTExportedTypeDeclarations</key>
 	<array>
 		<dict>

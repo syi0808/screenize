@@ -35,9 +35,9 @@ echo "Using SwiftLint: $SWIFTLINT"
 
 if [ "$1" == "--fix" ]; then
     echo "Running SwiftLint with auto-fix..."
-    "$SWIFTLINT" --fix
+    "$SWIFTLINT" lint --no-cache --fix
     echo ""
     echo "Running SwiftLint again to show remaining issues..."
 fi
 
-"$SWIFTLINT" lint
+"$SWIFTLINT" lint --no-cache
