@@ -18,6 +18,12 @@ A write acquires an advisory lock on the package directory, verifies the revisio
 
 The media clock starts with the first complete screen frame. Pauses remove the same host-time interval from sample timestamps and event times. Stream callbacks share a serial queue. The editor and replay coordinator run on the main actor.
 
+## Editor structure
+
+SwiftUI owns the window toolbar, menu commands and recording sheets. AppKit's `NSSplitViewController` hosts the takes sidebar, editor and inspector. All three share one main-actor `StudioModel`. Only the transport and playhead marker subscribe to the playback clock. The sidebar and inspector remain independent of playback ticks.
+
+The filmstrip and the target picker use original movie frames. `ClipPosition.resolve` maps the edited playhead through clips and speed changes for camera targeting. Script actions retain the original recording coordinates and clock. The manual zoom sheet shows the bounded viewport and validates the entire set of regions before saving. An in-memory cache limits thumbnail cost. Poster and thumbnail requests share a decoder queue and can reuse a working software fallback. On Macs without a Metal device, still images use an installed FFmpeg directly. AVPlayer attaches the edited movie on demand for scrubbing or playback.
+
 ## Time and framing
 
 - Script time belongs to the next performance. Script edits can extend beyond the current movie.
@@ -40,6 +46,19 @@ python3 scripts/smoke.py "$BUILD/Build/Products/Debug/Screenize.app/Contents/Mac
 ```
 
 The smoke test uses a generated six-second movie with a tone. It validates a three-second edit with two clip ranges, a speed change, automatic framing, a PNG still, both audio and video streams, stale-write rejection, protected output paths, legacy import and MCP tool discovery.
+
+### Offscreen editor check
+
+The following check uses a temporary project and a generated silent movie. It opens the native split controller without showing a window, switches appearance, reveals the inspector, splits a clip, verifies undo and redo, changes the script independently of the take, and closes the project. Use a Mac with a desktop session and FFmpeg installed. Run from the repository root in zsh or bash.
+
+```bash
+CHECK=$(mktemp -d)
+ffmpeg -loglevel error -f lavfi -i testsrc2=size=960x540:rate=30 -t 6 -c:v libx264 "$CHECK/source.mp4"
+swiftc Screenize/{Domain,Media,Capture,Automation,Studio}/*.swift scripts/check-editor.swift -o "$CHECK/check-editor"
+"$CHECK/check-editor" "$CHECK/source.mp4"
+```
+
+For visual checks, switch between light and dark appearances with the editor open. Resize both dividers, hide and reveal each pane, scrub to a clip boundary, and drag the camera target to each corner. Check that the crop stays on the frame. Use the keyboard commands documented in the README and confirm that the editor has the same selection after reopening the inspector.
 
 ### Native recording checklist
 
